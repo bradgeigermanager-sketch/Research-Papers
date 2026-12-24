@@ -56,3 +56,20 @@ A relationship is not established by similar filenames. Use the enumerated relat
 - `needs_source`: source is unavailable or insufficient for the intended field.
 
 A document marked `reviewed` is not thereby peer-reviewed, published, scientifically validated, or legally authoritative. These are separate attributes and require their own evidence.
+
+
+## PDF extraction pipeline
+
+`scripts/extract_pdf_metadata.py` creates a page-addressable extraction artifact from the catalogue's PDF entries. It records the source path, catalogue revision, SHA-256 of the exact PDF bytes, extraction timestamp/method, raw embedded PDF metadata, page count, per-page text, and extraction warnings/status.
+
+Run locally from a checkout:
+
+```bash
+python -m pip install pypdf
+python scripts/extract_pdf_metadata.py --check-only
+python scripts/extract_pdf_metadata.py
+```
+
+The default output is `build/pdf-extraction-candidates.jsonl`. It is a generated working artifact, not a reviewed publication record; it should not be committed as source metadata or served as a verified abstract. Each page is separately addressable so future search snippets can cite the page they came from. Image-only/scanned pages may yield no text; OCR is a separate later stage and must retain its own method/status and page provenance. Encrypted or failed documents remain visible in the output with warnings rather than silently disappearing.
+
+The extractor never changes original PDFs or the catalogue. A changed PDF produces a different SHA-256 and should trigger re-extraction/review. Extracted PDF metadata and text remain unverified until a reviewer checks them against the source.
