@@ -108,3 +108,8 @@ A proposed GitHub Pages reading room is being developed on the `draft/research-l
 - [Browse the machine-readable document catalogue](catalog.json)
 
 The portal remains a draft until its pull request is reviewed and merged and GitHub Pages deployment is verified. Original repository files remain unchanged.
+
+
+### Reading-room design
+
+The reading-room interface and its format-led component strategy are documented in [Reading-room component architecture](docs/READING_ROOM_COMPONENT_ARCHITECTURE.md). This explains which components are grounded in current file metadata and which richer features are deferred until content extraction and review are available.
