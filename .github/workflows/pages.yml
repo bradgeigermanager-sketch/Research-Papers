@@ -26,6 +26,8 @@ jobs:
           sparse-checkout-cone-mode: false
       - name: Configure Pages
         uses: actions/configure-pages@v5
+        with:
+          enablement: true
       - name: Upload reading room and source documents
         uses: actions/upload-pages-artifact@v3
         with:
