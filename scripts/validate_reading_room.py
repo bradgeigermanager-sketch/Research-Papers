@@ -58,7 +58,7 @@ page = (ROOT / "index.html").read_text(encoding="utf-8")
 parser = DocumentParser()
 parser.feed(page)
 assert parser.has_main, "Missing main landmark"
-for required in ("catalog.json", "aria-label", "Skip to document browser", "PDF"):
+for required in ("catalog.json", "aria-label", "Skip to document browser", "PDF", "data-view", "renderMarkdown", "renderBib", "data-lines", "data-wrap"):
     assert required.lower() in page.lower(), f"Missing expected page feature: {required}"
 
 print(
