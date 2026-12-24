@@ -97,3 +97,14 @@ POST an image to `/parse`.
 Add a reconciliation engine that calculates the geodesic distance between
 every OCR-derived coordinate and every EXIF-derived coordinate, classifies
 agreement/disagreement, and records the result as another provenance edge.
+
+
+## Research Papers reading room
+
+A proposed GitHub Pages reading room is being developed on the `draft/research-library-portal` branch. It provides a searchable catalogue, embedded PDF reading, in-page text/source viewing, and provenance links to original repository files.
+
+- [Open the reading-room source page](index.html)
+- [Read the reading-room design and provenance notes](docs/READING_ROOM.md)
+- [Browse the machine-readable document catalogue](catalog.json)
+
+The portal remains a draft until its pull request is reviewed and merged and GitHub Pages deployment is verified. Original repository files remain unchanged.
