@@ -32,7 +32,7 @@ header{background:var(--navy);color:#fff;padding:42px max(20px,calc((100vw - 132
 <script>
 (()=>{'use strict';
 const $=id=>document.getElementById(id);let all=[],visible=[],active=null;
-const encPath=p=>p.split('/').map(encodeURIComponent).join('/');
+const encPath=p=>p.split('/').map(s=>encodeURIComponent(s).replace(/[!'()*]/g,c=>'%'+c.charCodeAt(0).toString(16).toUpperCase())).join('/');
 const bytes=n=>n<1024?n+' B':n<1048576?(n/1024).toFixed(1)+' KB':(n/1048576).toFixed(2)+' MB';
 function render(){const q=$('search').value.trim().toLowerCase(),t=$('type').value,sort=$('sort').value;visible=all.filter(x=>(t==='all'||x.kind===t)&&(x.title+' '+x.path).toLowerCase().includes(q));visible.sort((a,b)=>sort==='size'?b.size_bytes-a.size_bytes:sort==='title-desc'?b.title.localeCompare(a.title):a.title.localeCompare(b.title));$('result-heading').textContent='Documents ('+visible.length+')';$('results').innerHTML=visible.length?visible.map((x,i)=>'<button class="result" type="button" role="listitem" data-index="'+i+'" aria-current="'+(active&&active.path===x.path)+'"><strong>'+esc(x.title)+'</strong><small><span class="tag">'+esc(x.extension)+'</span>'+bytes(x.size_bytes)+' · '+esc(x.path)+'</small></button>').join(''):'<div class="empty">No documents match this search.</div>';if(active&&!visible.some(x=>x.path===active.path))clearViewer();}
 function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
