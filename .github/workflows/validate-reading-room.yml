@@ -1,0 +1,40 @@
+name: Validate Research Papers reading room
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            /*
+            !/A_Highly_Decoupled_Compounding_Tragedy_of_the_Commons_-_A_Market_in_Which_Independent_Brokers_Compete_to_Market_Products_Whose_Defects_are_Systematically_Underrepresented_While_Organizational_Purchasers_are_Incentivized_to_Acquire_Those_Products_Rather_Than_to_Maximize_Their_Actual_Long-Term_Value.txt
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Install PDF extraction dependency
+        run: python -m pip install pypdf
+      - name: Validate catalogue, metadata queue, and source-file integrity
+        run: python scripts/validate_reading_room.py
+      - name: Check PDF extraction pipeline inputs
+        run: python scripts/extract_pdf_metadata.py --check-only
+      - name: Check embedded JavaScript syntax
+        shell: bash
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import re
+          html = Path("index.html").read_text(encoding="utf-8")
+          scripts = re.findall(r"<script>(.*?)</script>", html, flags=re.S)
+          assert scripts, "No inline application script found"
+          Path("/tmp/reading-room.js").write_text("\n".join(scripts), encoding="utf-8")
+          PY
+          node --check /tmp/reading-room.js

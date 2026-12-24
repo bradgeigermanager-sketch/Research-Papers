@@ -1,0 +1,35 @@
+name: Publish Research Papers reading room
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: research-papers-pages
+  cancel-in-progress: true
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            /*
+            !/A_Highly_Decoupled_Compounding_Tragedy_of_the_Commons_-_A_Market_in_Which_Independent_Brokers_Compete_to_Market_Products_Whose_Defects_are_Systematically_Underrepresented_While_Organizational_Purchasers_are_Incentivized_to_Acquire_Those_Products_Rather_Than_to_Maximize_Their_Actual_Long-Term_Value.txt
+          sparse-checkout-cone-mode: false
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+      - name: Upload reading room and source documents
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

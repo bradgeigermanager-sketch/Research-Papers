@@ -1,0 +1,2359 @@
+{
+  "schema_version": "1.0.0",
+  "catalog_id": "research-papers-document-catalog",
+  "repository": "bradgeigermanager-sketch/Research-Papers",
+  "source_revision": "e3d1bb12b8ce073693ce5058d906faffee7ad359",
+  "generated_from": "Git tree metadata; source files are not modified by the catalogue generator",
+  "counts": {
+    "total": 293,
+    "pdf": 86,
+    "text": 202,
+    "other": 5
+  },
+  "entries": [
+    {
+      "title": "3rd_part_deauthentication_attacks",
+      "path": "3rd_part_deauthentication_attacks.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 469,
+      "git_blob_sha": "308de68b10e799646a2a8d2080dbb2060f883323"
+    },
+    {
+      "title": "A Highly Decoupled, Compounding Tragedy of the Commons - a market in which independent brokers compete to market products whose defects are systematically underrepresented, while organizational purchasers are incen",
+      "path": "A Highly Decoupled, Compounding Tragedy of the Commons - a market in which independent brokers compete to market products whose defects are systematically underrepresented, while organizational purchasers are incen.pdf",
+      "extension": "pdf",
+      "kind": "pdf",
+      "size_bytes": 49759,
+      "git_blob_sha": "7c719d42337b8ad956ae17e5b5e7889e77b9191b"
+    },
+    {
+      "title": "A clean, modal, time-sensitive logic where Recognition and Comprehension are modal operators with sharp semantics",
+      "path": "A clean, modal, time-sensitive logic where Recognition and Comprehension are modal operators with sharp semantics.pdf",
+      "extension": "pdf",
+      "kind": "pdf",
+      "size_bytes": 79352,
+      "git_blob_sha": "b2cf50e5b41363f025a8152af292e0c34586ca23"
+    },
+    {
+      "title": "ASTA-TP_Attack_Flow_&_Risk_Heatmap_Diagram",
+      "path": "ASTA-TP_Attack_Flow_&_Risk_Heatmap_Diagram.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 4727,
+      "git_blob_sha": "0cc47b1a672d51e6cd0c8a599e86d5ec447f05bd"
+    },
+    {
+      "title": "ASTA-TP_Formal_Specification_Standard",
+      "path": "ASTA-TP_Formal_Specification_Standard.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 8258,
+      "git_blob_sha": "6d5fdc5dea9ef6e5e71ae663ca7a37995439ec7a"
+    },
+    {
+      "title": "ASTA-TP_Formal_Threat_Model_Matrix",
+      "path": "ASTA-TP_Formal_Threat_Model_Matrix.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 10357,
+      "git_blob_sha": "082e8eba70241a30b15ab0dad6faaa0f09e9f0f3"
+    },
+    {
+      "title": "ASTA-TP_Implementation_Guide",
+      "path": "ASTA-TP_Implementation_Guide.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 11141,
+      "git_blob_sha": "5ac428ff1382c498d7e8d7311854b2681b27db92"
+    },
+    {
+      "title": "ASTA-TP_Implementation_Kit",
+      "path": "ASTA-TP_Implementation_Kit.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 9387,
+      "git_blob_sha": "a63c5f1b319f828e1c6bd4fc105ba5af12624246"
+    },
+    {
+      "title": "ASTA-TP_Mermaid_->_PDF_Export_Workflow",
+      "path": "ASTA-TP_Mermaid_->_PDF_Export_Workflow.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 4975,
+      "git_blob_sha": "2d720f959a137f2aa85fdb46e6c23fa08b1296e7"
+    },
+    {
+      "title": "ASTA-TP_Mini_Cluster_(Local_SOC)",
+      "path": "ASTA-TP_Mini_Cluster_(Local_SOC).txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 7392,
+      "git_blob_sha": "9dffd413740531541d73170d526b28604c3468e8"
+    },
+    {
+      "title": "ASTA-TP_Production-Grade_Architecture",
+      "path": "ASTA-TP_Production-Grade_Architecture.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 11654,
+      "git_blob_sha": "1fee984bcb00aeae3f9603083b09f644ec58cb55"
+    },
+    {
+      "title": "ASTA-TP_Production_Deployment_Stack_(Kubernetes_Edition)",
+      "path": "ASTA-TP_Production_Deployment_Stack_(Kubernetes_Edition).txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 8947,
+      "git_blob_sha": "94b12a18e49b8a67d9625b6c7398842a62efa7ca"
+    },
+    {
+      "title": "ASTA-TP_Reference_Implementation_Architecture",
+      "path": "ASTA-TP_Reference_Implementation_Architecture.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 8520,
+      "git_blob_sha": "4f0a2893474afa682404b82cd59dbbfdebb8f7b5"
+    },
+    {
+      "title": "ASTA-TP_SOC_Dashboard_Design",
+      "path": "ASTA-TP_SOC_Dashboard_Design.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 6595,
+      "git_blob_sha": "bd7e38c42e143ebbf7eef548c114d3810cdeccac"
+    },
+    {
+      "title": "ASTA-TP_SOC_Dashboard_Reference_Code",
+      "path": "ASTA-TP_SOC_Dashboard_Reference_Code.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 7666,
+      "git_blob_sha": "c3212c0eb982b3cb646b8f676fa679a2b1b2985d"
+    },
+    {
+      "title": "ASTA-TP_Security_Architecture_Diagram_PDF_(Concept)",
+      "path": "ASTA-TP_Security_Architecture_Diagram_PDF_(Concept).txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 3380,
+      "git_blob_sha": "9f1c0b47179ba8ebdcbe355d525fb4b199f37ecd"
+    },
+    {
+      "title": "A_Highly_Decoupled_Compounding_Tragedy_of_the_Commons_-_A_Market_in_Which_Independent_Brokers_Compete_to_Market_Products_Whose_Defects_are_Systematically_Underrepresented_While_Organizational_Purchasers_are_Incentivized_to_Acquire_Those_Products_Rather_Than_to_Maximize_Their_Actual_Long-Term_Value",
+      "path": "A_Highly_Decoupled_Compounding_Tragedy_of_the_Commons_-_A_Market_in_Which_Independent_Brokers_Compete_to_Market_Products_Whose_Defects_are_Systematically_Underrepresented_While_Organizational_Purchasers_are_Incentivized_to_Acquire_Those_Products_Rather_Than_to_Maximize_Their_Actual_Long-Term_Value.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 2822,
+      "git_blob_sha": "cd4ac7bf0b2308a12a0b799e668fcf3be23e34d3"
+    },
+    {
+      "title": "Analysis Capability Parity in Voluntary Collective Associations- An Information and Library Sciences Perspective (1)",
+      "path": "Analysis Capability Parity in Voluntary Collective Associations- An Information and Library Sciences Perspective (1).pdf",
+      "extension": "pdf",
+      "kind": "pdf",
+      "size_bytes": 87894,
+      "git_blob_sha": "c43865d6b49f2e238c563e46c40c010c58de9111"
+    },
+    {
+      "title": "Analysis of Perceptual Distortions and Network Degradation in Synthetic Environment Overlays",
+      "path": "Analysis of Perceptual Distortions and Network Degradation in Synthetic Environment Overlays.pdf",
+      "extension": "pdf",
+      "kind": "pdf",
+      "size_bytes": 91699,
+      "git_blob_sha": "6da100fa98b4a8aefe02aea556d2e4b594719457"
+    },
+    {
+      "title": "Architecture of Shielded-Face Tetragonal Field Projections",
+      "path": "Architecture of Shielded-Face Tetragonal Field Projections.pdf",
+      "extension": "pdf",
+      "kind": "pdf",
+      "size_bytes": 79456,
+      "git_blob_sha": "24d8602e96844e7c5f8b56b415a53224304f4711"
+    },
+    {
+      "title": "Architecture_of_Shielded-Face_Tetragonal_Field_Projections",
+      "path": "Architecture_of_Shielded-Face_Tetragonal_Field_Projections.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 3568,
+      "git_blob_sha": "a41a706b5a45ce3d13b161c5ec00ae8b2b4f6816"
+    },
+    {
+      "title": "Agent Information Evaluation, Provenance, Reliability, and Actionability System",
+      "path": "Asset/Agent Information Evaluation, Provenance, Reliability, and Actionability System",
+      "extension": "none",
+      "kind": "file",
+      "size_bytes": 15874,
+      "git_blob_sha": "817837630e501a2a666719fce70c3b5df2c52316"
+    },
+    {
+      "title": "criminals_already_fleeing_prosecution_and_outside_of_populated_areas",
+      "path": "Asset/criminals_already_fleeing_prosecution_and_outside_of_populated_areas.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 222,
+      "git_blob_sha": "75c9b067234eed79eb0f3c1c44799b8e7eb21b07"
+    },
+    {
+      "title": "interests_in_continued_chaos",
+      "path": "Asset/interests_in_continued_chaos.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 221,
+      "git_blob_sha": "ebb302a1164e70ae6f19077b1995034a9f0c1fb5"
+    },
+    {
+      "title": "time_travel-related_societies'_versions_of_severe_economic_or_military_fraud",
+      "path": "Asset/time_travel-related_societies'_versions_of_severe_economic_or_military_fraud.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 1136,
+      "git_blob_sha": "257192cf697651d4d6eb2dc88b7798c3a9c83174"
+    },
+    {
+      "title": "trapping_system:_legality-free_zone",
+      "path": "Asset/trapping_system:_legality-free_zone.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 10609,
+      "git_blob_sha": "fc6d3498860b2f9c7bbd0e66d7fd8e63fdcb8c5d"
+    },
+    {
+      "title": "Asymmetric Threat Vector- Mass-Broadcast Exploitation of Neurologically Compromised Temporal Duplicates",
+      "path": "Asymmetric Threat Vector- Mass-Broadcast Exploitation of Neurologically Compromised Temporal Duplicates.pdf",
+      "extension": "pdf",
+      "kind": "pdf",
+      "size_bytes": 85315,
+      "git_blob_sha": "170d1061e63c34432b546bf6a69ec561638d01da"
+    },
+    {
+      "title": "Bad_Actors_Actively_Use_to_Conceal_Their_Advanced_Technology_Knowledge",
+      "path": "Bad_Actors_Actively_Use_to_Conceal_Their_Advanced_Technology_Knowledge.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 2911,
+      "git_blob_sha": "4ccb420d966b1003a23797506df6734e7d5f2bd3"
+    },
+    {
+      "title": "Bad_Actors_Degrading_Perceived_Technicatl_Skill_Level",
+      "path": "Bad_Actors_Degrading_Perceived_Technicatl_Skill_Level.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 3152,
+      "git_blob_sha": "736f5942366be86be21e02629f034aa153b6411b"
+    },
+    {
+      "title": "Bad_Actors_and_Operational_Advantages_They_Gain_by_Down-Playing_or_Concealing_the_Sophistication_Levels_of_Their_Knowledge",
+      "path": "Bad_Actors_and_Operational_Advantages_They_Gain_by_Down-Playing_or_Concealing_the_Sophistication_Levels_of_Their_Knowledge.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 2778,
+      "git_blob_sha": "6feb3842d6716467535ef9ecc3c8d37e1c1b8377"
+    },
+    {
+      "title": "Cognitive Science - Chapter 7 - Recognition Comprehension and the Cognitive Meaning of Noticing",
+      "path": "Cognitive Science - Chapter 7 - Recognition Comprehension and the Cognitive Meaning of Noticing.pdf",
+      "extension": "pdf",
+      "kind": "pdf",
+      "size_bytes": 86731,
+      "git_blob_sha": "178fdeb0da04802177359327622863cd278e03e4"
+    },
+    {
+      "title": "Cognitive Spoofing and Neuroforensic Invalidation- The Cyber-Criminology of Compromised Brain Emulations",
+      "path": "Cognitive Spoofing and Neuroforensic Invalidation- The Cyber-Criminology of Compromised Brain Emulations.pdf",
+      "extension": "pdf",
+      "kind": "pdf",
+      "size_bytes": 86341,
+      "git_blob_sha": "626af4a54308d260b7100402a0918ca6252ccd8e"
+    },
+    {
+      "title": "Community Handout Understanding Precious‑Metal Misuse & Community Safety",
+      "path": "Community Handout Understanding Precious‑Metal Misuse & Community Safety.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 3896,
+      "git_blob_sha": "ce46b33662e02437d2a124b520f10f180adc74ff"
+    },
+    {
+      "title": "Community Meeting Script - Precious‑Metal–Enabled Criminal Relocation: What Our Community Should Know",
+      "path": "Community Meeting Script - Precious‑Metal–Enabled Criminal Relocation: What Our Community Should Know.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 4653,
+      "git_blob_sha": "8a12d8fd9ba6783838c3a48179d1b1f0c7be3857"
+    },
+    {
+      "title": "Control Theory - Chapter 9 - Recognition Comprehension and the Control-Theoretic Interpretation of Noticing",
+      "path": "Control Theory - Chapter 9 - Recognition Comprehension and the Control-Theoretic Interpretation of Noticing.pdf",
+      "extension": "pdf",
+      "kind": "pdf",
+      "size_bytes": 87595,
+      "git_blob_sha": "a358104f96e5886370e4203c19e8737bef4857d4"
+    },
+    {
+      "title": "Correlated Identity Signal Failure (CISF)- A Framework for Understanding and Mitigating Systemic Authentication Collapse in Ubiquitous Digital Societies",
+      "path": "Correlated Identity Signal Failure (CISF)- A Framework for Understanding and Mitigating Systemic Authentication Collapse in Ubiquitous Digital Societies.pdf",
+      "extension": "pdf",
+      "kind": "pdf",
+      "size_bytes": 122680,
+      "git_blob_sha": "997111c1cb36782c527788e6cab32301498b8590"
+    },
+    {
+      "title": "Correlated Identity Signal Failure and the False Invader Paradigm- A Unified Theory of Authentication Collapse, Trust Infrastructure Failure, and Cyber-Physical Resilience in Ubiquitous Digital Societies",
+      "path": "Correlated Identity Signal Failure and the False Invader Paradigm- A Unified Theory of Authentication Collapse, Trust Infrastructure Failure, and Cyber-Physical Resilience in Ubiquitous Digital Societies.pdf",
+      "extension": "pdf",
+      "kind": "pdf",
+      "size_bytes": 146174,
+      "git_blob_sha": "6898f885fff90166d8186c0b0cf9548db2367ad4"
+    },
+    {
+      "title": "Covert Resource Weaponization Through Embedded Agents- A Generalized Security Field Description",
+      "path": "Covert Resource Weaponization Through Embedded Agents- A Generalized Security Field Description.pdf",
+      "extension": "pdf",
+      "kind": "pdf",
+      "size_bytes": 91457,
+      "git_blob_sha": "854ab3ed5895c82a58b3cac19b0435b95a451bb9"
+    },
+    {
+      "title": "Criminal Decision‑Making Under Conditions of Inaccurate Information: How Erroneous Data Environments Generate False Criminal Opportunities",
+      "path": "Criminal Decision‑Making Under Conditions of Inaccurate Information: How Erroneous Data Environments Generate False Criminal Opportunities.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 11045,
+      "git_blob_sha": "b803e3afc3dda8e000b467237af0f1c86b7842e4"
+    },
+    {
+      "title": "Criminals_Concealing_Their_Prior_Device_Communications_or_Computer-Related_Criminal_History",
+      "path": "Criminals_Concealing_Their_Prior_Device_Communications_or_Computer-Related_Criminal_History.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 3205,
+      "git_blob_sha": "5510ecfe3a8b05232474871a14dcbe8ffa748836"
+    },
+    {
+      "title": "DARVO_Institutional_Authority_and_the_Manufacture_of_Expert_Endorsement",
+      "path": "DARVO_Institutional_Authority_and_the_Manufacture_of_Expert_Endorsement.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 76717,
+      "git_blob_sha": "92896dffddafa07fb345be3d1faf2318552887b5"
+    },
+    {
+      "title": "Dampened Cognition, Suppressed Life‑Signals, and Identity Interference- A Security Analysis of Commercially Provided Privacy Technologies as Potential Deauthentication Attack Vectors",
+      "path": "Dampened Cognition, Suppressed Life‑Signals, and Identity Interference- A Security Analysis of Commercially Provided Privacy Technologies as Potential Deauthentication Attack Vectors.pdf",
+      "extension": "pdf",
+      "kind": "pdf",
+      "size_bytes": 95495,
+      "git_blob_sha": "47abea2110b9c67d9cdb2cca77048df8abbdcd96"
+    },
+    {
+      "title": "Dampened Cognition, Suppressed Life‑Signals, and Identity Interference: A Security Analysis of Commercially Provided Privacy Technologies as Potential Deauthentication Attack Vectors",
+      "path": "Dampened Cognition, Suppressed Life‑Signals, and Identity Interference: A Security Analysis of Commercially Provided Privacy Technologies as Potential Deauthentication Attack Vectors.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 8230,
+      "git_blob_sha": "2affdd63f32d97bf903224301e34997153c23378"
+    },
+    {
+      "title": "Deauthentication Cascades as a Global Security Risk- A Theoretical Framework for Individual‑to‑Planetary Authentication Collapse Events",
+      "path": "Deauthentication Cascades as a Global Security Risk- A Theoretical Framework for Individual‑to‑Planetary Authentication Collapse Events.pdf",
+      "extension": "pdf",
+      "kind": "pdf",
+      "size_bytes": 90103,
+      "git_blob_sha": "42f08dbe4b789ec1d7503553ed1ceae1d14ce191"
+    },
+    {
+      "title": "Defending Against Mirror Environment Intelligence Gathering",
+      "path": "Defending Against Mirror Environment Intelligence Gathering.pdf",
+      "extension": "pdf",
+      "kind": "pdf",
+      "size_bytes": 138810,
+      "git_blob_sha": "0ab03929398dd0494ead4655125dca765cd0b027"
+    },
+    {
+      "title": "Defending Against Synthetic Duplication and Authenticity Displacement",
+      "path": "Defending Against Synthetic Duplication and Authenticity Displacement.pdf",
+      "extension": "pdf",
+      "kind": "pdf",
+      "size_bytes": 137292,
+      "git_blob_sha": "bb0f0ffa04d0167a4acab912c038546efaa9fd6b"
+    },
+    {
+      "title": "Double Sale Fraud- A Multi-Dimensional Analysis of Property Rights Contractual Obligation and Criminal Liability",
+      "path": "Double Sale Fraud- A Multi-Dimensional Analysis of Property Rights Contractual Obligation and Criminal Liability.pdf",
+      "extension": "pdf",
+      "kind": "pdf",
+      "size_bytes": 100770,
+      "git_blob_sha": "97fbba7264f24a637001c81d5203199aac6140c8"
+    },
+    {
+      "title": "Duplicating this universe would always relate to duplicating the numerous and advanced legal robots, starships and artificial planet-devices in it alongside everything and everyone else duplicated",
+      "path": "Duplicating this universe would always relate to duplicating the numerous and advanced legal robots, starships and artificial planet-devices in it alongside everything and everyone else duplicated.pdf",
+      "extension": "pdf",
+      "kind": "pdf",
+      "size_bytes": 20610,
+      "git_blob_sha": "1ef0fec658689f6663299efcab96ff0bbfcf337c"
+    },
+    {
+      "title": "Executive Summary",
+      "path": "Executive Summary.pdf",
+      "extension": "pdf",
+      "kind": "pdf",
+      "size_bytes": 88202,
+      "git_blob_sha": "ce10eb1e67ee83b46c35c5a495edc566cc33abd7"
+    },
+    {
+      "title": "External Influence Operations Against a Revolutionary Fear System:   A Systems‑Level Security Analysis of the Reign of Terror Under Coordinated Manipulation",
+      "path": "External Influence Operations Against a Revolutionary Fear System:   A Systems‑Level Security Analysis of the Reign of Terror Under Coordinated Manipulation.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 7209,
+      "git_blob_sha": "dc2733a1c29c9babcdcb9bf4964c8bd13efb2f86"
+    },
+    {
+      "title": "FBI Library Criminology Resources",
+      "path": "FBI Library Criminology Resources.pdf",
+      "extension": "pdf",
+      "kind": "pdf",
+      "size_bytes": 89456,
+      "git_blob_sha": "368e037d058fcb8e2d3c9145c95fb156e7b49e04"
+    },
+    {
+      "title": "FBI_Library_Criminology_Resources",
+      "path": "FBI_Library_Criminology_Resources.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 82,
+      "git_blob_sha": "97ac8311dd6ef6931403f84b4717d4405633f2c2"
+    },
+    {
+      "title": "Fabricated Internal Ownership Claims in Hierarchical Illicit Networks (FIOCHIN)",
+      "path": "Fabricated Internal Ownership Claims in Hierarchical Illicit Networks (FIOCHIN).pdf",
+      "extension": "pdf",
+      "kind": "pdf",
+      "size_bytes": 63076,
+      "git_blob_sha": "6e0751ea6d5c600f5998db3bba7e329dea3868f4"
+    },
+    {
+      "title": "Foreign Lobbying As A Subversion Vector",
+      "path": "Foreign Lobbying As A Subversion Vector.pdf",
+      "extension": "pdf",
+      "kind": "pdf",
+      "size_bytes": 59157,
+      "git_blob_sha": "105decfc8641fdea5f4ffb67d4cf13c2702c39ed"
+    },
+    {
+      "title": "Frictional Disengagement- Autonomous Severance Protocols and Network Resilience in Illicit Energy-Signature Syndicates",
+      "path": "Frictional Disengagement- Autonomous Severance Protocols and Network Resilience in Illicit Energy-Signature Syndicates.pdf",
+      "extension": "pdf",
+      "kind": "pdf",
+      "size_bytes": 93333,
+      "git_blob_sha": "e1d140441ac63d58d45b953c96f1cdd4cdd48162"
+    },
+    {
+      "title": "Game Worlds Where There Are No Laws Or Citizens",
+      "path": "Game Worlds Where There Are No Laws Or Citizens.pdf",
+      "extension": "pdf",
+      "kind": "pdf",
+      "size_bytes": 24148,
+      "git_blob_sha": "4d1846a4c27e66478d29096529388a4738aa7c33"
+    },
+    {
+      "title": "IMG_20261008_015233",
+      "path": "IMG_20261008_015233.png",
+      "extension": "png",
+      "kind": "file",
+      "size_bytes": 1951118,
+      "git_blob_sha": "395099716fc2f585186995d5156e4d37311cba39"
+    },
+    {
+      "title": "Informant_-_Handler_Game",
+      "path": "Informant_-_Handler_Game.latex",
+      "extension": "latex",
+      "kind": "text",
+      "size_bytes": 5577,
+      "git_blob_sha": "9235dacfa550fbcd7cc56e3c03f5b07c8404e5bf"
+    },
+    {
+      "title": "Makefile",
+      "path": "Informant_Handler_Game/Makefile",
+      "extension": "none",
+      "kind": "file",
+      "size_bytes": 405,
+      "git_blob_sha": "1c1d739db7cca9cd176590be33dee83050b448e2"
+    },
+    {
+      "title": "macros",
+      "path": "Informant_Handler_Game/macros.tex",
+      "extension": "tex",
+      "kind": "text",
+      "size_bytes": 302,
+      "git_blob_sha": "0efb9734a7cf94fb5f4f37ba0e580a295812dc50"
+    },
+    {
+      "title": "main",
+      "path": "Informant_Handler_Game/main.tex",
+      "extension": "tex",
+      "kind": "text",
+      "size_bytes": 728,
+      "git_blob_sha": "9478072bdc1869bb210ee09db1013b2e6b561983"
+    },
+    {
+      "title": "references",
+      "path": "Informant_Handler_Game/references.bib",
+      "extension": "bib",
+      "kind": "text",
+      "size_bytes": 1667,
+      "git_blob_sha": "589192cdf30a253f672c891eec17b8bae69f312a"
+    },
+    {
+      "title": "01_introduction",
+      "path": "Informant_Handler_Game/sections/01_introduction.tex",
+      "extension": "tex",
+      "kind": "text",
+      "size_bytes": 394,
+      "git_blob_sha": "9eb306256e07c64892ecb0c4d90fbfa12523261d"
+    },
+    {
+      "title": "02_model_definition",
+      "path": "Informant_Handler_Game/sections/02_model_definition.tex",
+      "extension": "tex",
+      "kind": "text",
+      "size_bytes": 390,
+      "git_blob_sha": "556d2f14779186e11ca178658417541bb5d1b112"
+    },
+    {
+      "title": "03_stage_game",
+      "path": "Informant_Handler_Game/sections/03_stage_game.tex",
+      "extension": "tex",
+      "kind": "text",
+      "size_bytes": 391,
+      "git_blob_sha": "dcdb0b9ffd3f649914b3810128c640b93dbe0ec5"
+    },
+    {
+      "title": "04_payoffs",
+      "path": "Informant_Handler_Game/sections/04_payoffs.tex",
+      "extension": "tex",
+      "kind": "text",
+      "size_bytes": 297,
+      "git_blob_sha": "2c39a688aff4b770ad1b4d66e181cd5508a7aeb1"
+    },
+    {
+      "title": "05_equilibrium",
+      "path": "Informant_Handler_Game/sections/05_equilibrium.tex",
+      "extension": "tex",
+      "kind": "text",
+      "size_bytes": 503,
+      "git_blob_sha": "79d0127bb48b7ba3832264bdd7001aaab366654c"
+    },
+    {
+      "title": "06_comparative_statics",
+      "path": "Informant_Handler_Game/sections/06_comparative_statics.tex",
+      "extension": "tex",
+      "kind": "text",
+      "size_bytes": 398,
+      "git_blob_sha": "3254d2fbdcfc25cd1d725b25348347e99016ca7a"
+    },
+    {
+      "title": "07_numerical_examples",
+      "path": "Informant_Handler_Game/sections/07_numerical_examples.tex",
+      "extension": "tex",
+      "kind": "text",
+      "size_bytes": 378,
+      "git_blob_sha": "c74f75d434e63421834e220387cebd648aac8e1f"
+    },
+    {
+      "title": "08_conclusion",
+      "path": "Informant_Handler_Game/sections/08_conclusion.tex",
+      "extension": "tex",
+      "kind": "text",
+      "size_bytes": 249,
+      "git_blob_sha": "a73f680c44a1d3893ff524483eb13b849878b534"
+    },
+    {
+      "title": "tikz_equilibrium_map",
+      "path": "Informant_Handler_Game/tikz_equilibrium_map.tex",
+      "extension": "tex",
+      "kind": "text",
+      "size_bytes": 584,
+      "git_blob_sha": "78cd6ad4d36c4dea4f0f525af782eadb48082409"
+    },
+    {
+      "title": "tikz_payoff_graph",
+      "path": "Informant_Handler_Game/tikz_payoff_graph.tex",
+      "extension": "tex",
+      "kind": "text",
+      "size_bytes": 554,
+      "git_blob_sha": "9efdd67b458f547f6a59e6bfb8cf8d3617ce8c20"
+    },
+    {
+      "title": "tikz_stage_game",
+      "path": "Informant_Handler_Game/tikz_stage_game.tex",
+      "extension": "tex",
+      "kind": "text",
+      "size_bytes": 1113,
+      "git_blob_sha": "fe66fe4542637a41781b516eac8ed2a3aa3775af"
+    },
+    {
+      "title": "Information Asymmetry and the Propagation of Failure- A Script Analysis of Redundant Attempts in Shared Criminal Data Pools",
+      "path": "Information Asymmetry and the Propagation of Failure- A Script Analysis of Redundant Attempts in Shared Criminal Data Pools.pdf",
+      "extension": "pdf",
+      "kind": "pdf",
+      "size_bytes": 121372,
+      "git_blob_sha": "c62e68b6867c1b5315908ab160a0dafb10e5a39e"
+    },
+    {
+      "title": "Information‑Conditioned Offending Under State‑Generated Inaccuracies: A Criminological Analysis of Offender Behavior Shaped by Officially Produced Misleading Information",
+      "path": "Information‑Conditioned Offending Under State‑Generated Inaccuracies: A Criminological Analysis of Offender Behavior Shaped by Officially Produced Misleading Information.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 10705,
+      "git_blob_sha": "2552aed816005d9de192ac7b2dc8a26829c9fff5"
+    },
+    {
+      "title": "Institutional_DARVO_Reputational_Scandal_and_the_Potential_Concealment_of_Criminal_Conduct",
+      "path": "Institutional_DARVO_Reputational_Scandal_and_the_Potential_Concealment_of_Criminal_Conduct.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 82321,
+      "git_blob_sha": "563a5beea6cf61ca621d8b53050cfde1d456a083"
+    },
+    {
+      "title": "Instrumental Deception in Hierarchical Criminal Organizations- A Framework for Forced Proxy Engagement",
+      "path": "Instrumental Deception in Hierarchical Criminal Organizations- A Framework for Forced Proxy Engagement.pdf",
+      "extension": "pdf",
+      "kind": "pdf",
+      "size_bytes": 82113,
+      "git_blob_sha": "e099ab842deeb98cf09a83b40a8ec3a4f01f97a7"
+    },
+    {
+      "title": "Kinematic Obfuscation- The Tactical Weaponization of Environmental Disturbances in Pursuit Evasion",
+      "path": "Kinematic Obfuscation- The Tactical Weaponization of Environmental Disturbances in Pursuit Evasion.pdf",
+      "extension": "pdf",
+      "kind": "pdf",
+      "size_bytes": 93142,
+      "git_blob_sha": "8b2279eb2e8cd265e4f6c5fdb9d66529f824e0e9"
+    },
+    {
+      "title": "Kinship and Kompromat- The Strategic Exploitation of Elite Descendants in Asymmetric Warfare",
+      "path": "Kinship and Kompromat- The Strategic Exploitation of Elite Descendants in Asymmetric Warfare.pdf",
+      "extension": "pdf",
+      "kind": "pdf",
+      "size_bytes": 108902,
+      "git_blob_sha": "1dabdeab3cf9b48480d34c9f9b57e8fec8aa0926"
+    },
+    {
+      "title": "Knowledge-Denial_Efforts_and_Bad_Actors_Deliberately_Cultivating_The_Impression_of_Being_Unskilled_or_Unknowledgeable",
+      "path": "Knowledge-Denial_Efforts_and_Bad_Actors_Deliberately_Cultivating_The_Impression_of_Being_Unskilled_or_Unknowledgeable.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 3766,
+      "git_blob_sha": "659d4170f7314271a6ab0052140666c47f5cbd3f"
+    },
+    {
+      "title": "LaTeX_and_Numerical_Examples_Informant_-_Handler_Modeling_Game",
+      "path": "LaTeX_and_Numerical_Examples_Informant_-_Handler_Modeling_Game.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 10189,
+      "git_blob_sha": "985ecbeef577d6ae5389f3f3aea8484b4ed69759"
+    },
+    {
+      "title": "Labelled Comprehension V Recognition Logical Descriptions",
+      "path": "Labelled Comprehension V Recognition Logical Descriptions.pdf",
+      "extension": "pdf",
+      "kind": "pdf",
+      "size_bytes": 96420,
+      "git_blob_sha": "7aea6b0d8bcd9a3befec90403dcfe942f9d24b64"
+    },
+    {
+      "title": "Leadership Briefing Script — Precious‑Metal–Enabled Criminal Relocation",
+      "path": "Leadership Briefing Script — Precious‑Metal–Enabled Criminal Relocation.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 4836,
+      "git_blob_sha": "7b67e592054af6139ce54e0480b7a62a38e33ece"
+    },
+    {
+      "title": "Manufactured Incompetence and Epistemic Invalidation- The Weaponization of Perceived Incapacity in Corrupt Systems",
+      "path": "Manufactured Incompetence and Epistemic Invalidation- The Weaponization of Perceived Incapacity in Corrupt Systems.pdf",
+      "extension": "pdf",
+      "kind": "pdf",
+      "size_bytes": 117566,
+      "git_blob_sha": "039b50b4cfd7f28d4a94309db6a2ef60001c7513"
+    },
+    {
+      "title": "Mediated Epistemologies- The Divergence of Perceived and Physical Realities in Direct Energy-Signature Injection Frameworks",
+      "path": "Mediated Epistemologies- The Divergence of Perceived and Physical Realities in Direct Energy-Signature Injection Frameworks.pdf",
+      "extension": "pdf",
+      "kind": "pdf",
+      "size_bytes": 96943,
+      "git_blob_sha": "ff445ab2fedca3ffb2463e9beec61336cb07c405"
+    },
+    {
+      "title": "Miasma Life Support and The Dangers of Using Deliberately Miscalibrated Life Support to Indicate Suspicion",
+      "path": "Miasma Life Support and The Dangers of Using Deliberately Miscalibrated Life Support to Indicate Suspicion.pdf",
+      "extension": "pdf",
+      "kind": "pdf",
+      "size_bytes": 29748,
+      "git_blob_sha": "703fbc05f36b76fc563ad38c233208b350fb922b"
+    },
+    {
+      "title": "Mitigation_Framework_to_Avoid_Self-Sabotage_and_Counter_Minimization_of_Knowledgeability_Deceptions",
+      "path": "Mitigation_Framework_to_Avoid_Self-Sabotage_and_Counter_Minimization_of_Knowledgeability_Deceptions.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 2821,
+      "git_blob_sha": "35a916a79a59d455f8f21306d296d56bbc01d368"
+    },
+    {
+      "title": "Non-Linear Control - Chapter 14 - Recognition Comprehension and the Non-Linear Interpretation of Noticing",
+      "path": "Non-Linear Control - Chapter 14 - Recognition Comprehension and the Non-Linear Interpretation of Noticing.pdf",
+      "extension": "pdf",
+      "kind": "pdf",
+      "size_bytes": 92542,
+      "git_blob_sha": "cd9f5cfe6b243459b7c79404fb64163c514f0b4e"
+    },
+    {
+      "title": "Observability Limits in Cyber Defense- Distinguishing Distributed Swarm Offensives from Monolithic Attack Streams Through High-Fidelity Telemetry",
+      "path": "Observability Limits in Cyber Defense- Distinguishing Distributed Swarm Offensives from Monolithic Attack Streams Through High-Fidelity Telemetry.pdf",
+      "extension": "pdf",
+      "kind": "pdf",
+      "size_bytes": 118568,
+      "git_blob_sha": "7bb119e7103b9f5152e6cb337aafe4eaca5f8c22"
+    },
+    {
+      "title": "One‑Page Brief - Precious‑Metal–Enabled Criminal Relocation: Key Risks & Policy Priorities",
+      "path": "One‑Page Brief - Precious‑Metal–Enabled Criminal Relocation: Key Risks & Policy Priorities.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 3984,
+      "git_blob_sha": "ab9bbe00698a34e81917360b97322b7f4bb5fdbf"
+    },
+    {
+      "title": "Paradigms_of_Proxy_Control_Through_Inserted_or_Internally_Present_Assets",
+      "path": "Paradigms_of_Proxy_Control_Through_Inserted_or_Internally_Present_Assets.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 20001,
+      "git_blob_sha": "387095521e2f768d9139fcb70d1b9ebdd2924a98"
+    },
+    {
+      "title": "Parasitic Chaos- The Intelligence Architecture and Tactical Exploitation of Environmental Disturbances by Illicit Networks",
+      "path": "Parasitic Chaos- The Intelligence Architecture and Tactical Exploitation of Environmental Disturbances by Illicit Networks.pdf",
+      "extension": "pdf",
+      "kind": "pdf",
+      "size_bytes": 110464,
+      "git_blob_sha": "cf63c8320265486e44c9a4dacdaca7d293428693"
+    },
+    {
+      "title": "Physical Reality Arguing Against Embedding Adversarial Structures In Life Support Systems",
+      "path": "Physical Reality Arguing Against Embedding Adversarial Structures In Life Support Systems.pdf",
+      "extension": "pdf",
+      "kind": "pdf",
+      "size_bytes": 57021,
+      "git_blob_sha": "fd35d1225a807e38991e0379489df159a749f5a3"
+    },
+    {
+      "title": "Pi (digits)",
+      "path": "Pi (digits).txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 11699,
+      "git_blob_sha": "17a2d78c7141e22148d22eedcce251c4b1b4a3ae"
+    },
+    {
+      "title": "Policy Brief -Information‑Conditioned Criminal Behavior Resulting from Inaccurate Official Signals: Implications for Security, Law Enforcement, Military, and Judicial Systems",
+      "path": "Policy Brief -Information‑Conditioned Criminal Behavior Resulting from Inaccurate Official Signals: Implications for Security, Law Enforcement, Military, and Judicial Systems.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 8871,
+      "git_blob_sha": "bc97b95007c6b9672e7494db00120b036cf08f06"
+    },
+    {
+      "title": "Policy Paper - Precious‑Metal–Enabled Criminal Relocation: Intelligence, Detection, and Policy Frameworks",
+      "path": "Policy Paper - Precious‑Metal–Enabled Criminal Relocation: Intelligence, Detection, and Policy Frameworks.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 7531,
+      "git_blob_sha": "7d5603cf6dddc2b03f86f51d58ac283c7d8c1fe7"
+    },
+    {
+      "title": "Policy Paper: Mobility, Asset Transport, and Precious‑Metal Utilization Among Criminal Offenders Relocating to Avoid Detection",
+      "path": "Policy Paper: Mobility, Asset Transport, and Precious‑Metal Utilization Among Criminal Offenders Relocating to Avoid Detection.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 66363,
+      "git_blob_sha": "da532269da81505825755edcd022335c8ce784d7"
+    },
+    {
+      "title": "Post-Interdiction Threat Assessment- Proliferation and Neurological Compromise of Temporal Duplicates",
+      "path": "Post-Interdiction Threat Assessment- Proliferation and Neurological Compromise of Temporal Duplicates.pdf",
+      "extension": "pdf",
+      "kind": "pdf",
+      "size_bytes": 82000,
+      "git_blob_sha": "1ec6f23ba31a6de78d8395762013170e912f401a"
+    },
+    {
+      "title": "Prompt_+_Response_-_Legal_Jurisdictional_Issues",
+      "path": "Prompt_+_Response_-_Legal_Jurisdictional_Issues.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 3806,
+      "git_blob_sha": "c006b418507f3c7a9e655f7e929609814d0ab373"
+    },
+    {
+      "title": "Public Messaging Sheet - Precious‑Metal–Enabled Criminal Relocation: What the Public Should Know",
+      "path": "Public Messaging Sheet - Precious‑Metal–Enabled Criminal Relocation: What the Public Should Know.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 3521,
+      "git_blob_sha": "01477f686dc79d2c506a7e2d70370bc916d667a4"
+    },
+    {
+      "title": "README",
+      "path": "README.md",
+      "extension": "md",
+      "kind": "text",
+      "size_bytes": 2628,
+      "git_blob_sha": "a3a2c535b2ba663284449243fa511acf9a9f10a6"
+    },
+    {
+      "title": "README1",
+      "path": "README1.md",
+      "extension": "md",
+      "kind": "text",
+      "size_bytes": 2628,
+      "git_blob_sha": "a3a2c535b2ba663284449243fa511acf9a9f10a6"
+    },
+    {
+      "title": "Recognition Comprehension and the Epistemology of Noticing---A Cognitive Framework for Understanding Problems Before They Emerge",
+      "path": "Recognition Comprehension and the Epistemology of Noticing---A Cognitive Framework for Understanding Problems Before They Emerge.pdf",
+      "extension": "pdf",
+      "kind": "pdf",
+      "size_bytes": 81932,
+      "git_blob_sha": "5daddbf4d46b50f315a56d18451954cb8b7383e8"
+    },
+    {
+      "title": "Recognition Contrasted With Comprehension",
+      "path": "Recognition Contrasted With Comprehension.pdf",
+      "extension": "pdf",
+      "kind": "pdf",
+      "size_bytes": 82345,
+      "git_blob_sha": "ec993251863567e6b7d8b693fa1651740c1699ff"
+    },
+    {
+      "title": "Recognition v Comprehension - Logic Grammar",
+      "path": "Recognition v Comprehension - Logic Grammar.pdf",
+      "extension": "pdf",
+      "kind": "pdf",
+      "size_bytes": 71681,
+      "git_blob_sha": "a790995bdd66378c480b2bd15ef5f28ad8de921c"
+    },
+    {
+      "title": "Recognition v Comprehension Hilbert Proof System And Sequence Calculation Set",
+      "path": "Recognition v Comprehension Hilbert Proof System And Sequence Calculation Set.pdf",
+      "extension": "pdf",
+      "kind": "pdf",
+      "size_bytes": 81887,
+      "git_blob_sha": "4fe1aef493b8780eb620de020cc4d73a399eb0a1"
+    },
+    {
+      "title": "Recognition v Comprehension Hilbert Proofs",
+      "path": "Recognition v Comprehension Hilbert Proofs.pdf",
+      "extension": "pdf",
+      "kind": "pdf",
+      "size_bytes": 72876,
+      "git_blob_sha": "4bf864b8d00b160ecaccb45e0d1dee2f829f84a7"
+    },
+    {
+      "title": "Research_Paper_-_Architectural_Paradigms_for_LLM_Long-Term_Memory_and_Operational_Automation_Using_GitHub_APIs",
+      "path": "Research_Paper_-_Architectural_Paradigms_for_LLM_Long-Term_Memory_and_Operational_Automation_Using_GitHub_APIs.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 10445,
+      "git_blob_sha": "9f00a637420abba61eb0c0f280dd277e1775b452"
+    },
+    {
+      "title": "Research_Paper_-_The_Jurisprudential_Void_in_Interplanetary_Governance",
+      "path": "Research_Paper_-_The_Jurisprudential_Void_in_Interplanetary_Governance.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 5994,
+      "git_blob_sha": "ff1f26c9184c6ee83e29933baf20c1898974bf9f"
+    },
+    {
+      "title": "Research_Paper_-_The_Sovereignty-Entrapment_Loop_-_Interplanetary_SWATing_as_a_Tool_for_Geo-Political_Subversion",
+      "path": "Research_Paper_-_The_Sovereignty-Entrapment_Loop_-_Interplanetary_SWATing_as_a_Tool_for_Geo-Political_Subversion.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 6446,
+      "git_blob_sha": "abd8cba6ae935f573abcd586133c21a762afc891"
+    },
+    {
+      "title": "Research_Paper_-_The_Transfusion_of_Conflicts_Law_into_Criminal_Procedure",
+      "path": "Research_Paper_-_The_Transfusion_of_Conflicts_Law_into_Criminal_Procedure.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 6493,
+      "git_blob_sha": "1ca79df41bb2728d06784de0e2509ced773959f2"
+    },
+    {
+      "title": "Research_Paper_-_The_Verification_Crisis_in_Algorithmic_Property_Security",
+      "path": "Research_Paper_-_The_Verification_Crisis_in_Algorithmic_Property_Security.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 6278,
+      "git_blob_sha": "a1bb4e7edc89167c89d83819eb5826ee9d96a2ee"
+    },
+    {
+      "title": "Research_Paper_-_The_Weaponization_of_Compliance_-_\"Contractual_SWATing\"_in_Automated_Security_Ecosystems",
+      "path": "Research_Paper_-_The_Weaponization_of_Compliance_-_\"Contractual_SWATing\"_in_Automated_Security_Ecosystems.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 6172,
+      "git_blob_sha": "71948f8077f9b2c8bf4111ac75172d9dfb21eced"
+    },
+    {
+      "title": "Skewed Large Language Models as Planning and Execution Risks: Information Distortion, Reliance, and Cascading Error in AI-Assisted Decision Systems",
+      "path": "Skewed Large Language Models as Planning and Execution Risks: Information Distortion, Reliance, and Cascading Error in AI-Assisted Decision Systems",
+      "extension": "none",
+      "kind": "file",
+      "size_bytes": 54924,
+      "git_blob_sha": "b91deefd83232f9cae6f8b503f50de6a371d1c07"
+    },
+    {
+      "title": "Social Legitimacy ",
+      "path": "Social Legitimacy .pdf",
+      "extension": "pdf",
+      "kind": "pdf",
+      "size_bytes": 86512,
+      "git_blob_sha": "29316280cd770baa07bf257636792e05ab4b7af0"
+    },
+    {
+      "title": "Stochastic Degradation in Adversarial Graph Networks- The Impact of High-Frequency Schema Reprogramming on Perceptual Overlay Targeting",
+      "path": "Stochastic Degradation in Adversarial Graph Networks- The Impact of High-Frequency Schema Reprogramming on Perceptual Overlay Targeting.pdf",
+      "extension": "pdf",
+      "kind": "pdf",
+      "size_bytes": 86882,
+      "git_blob_sha": "f445107550a840d8ed37bcd84c03ea1d2ad286f1"
+    },
+    {
+      "title": "Strategic Nonfeasance and the Architecture of Corruption- Intentional Dereliction of Duty as a Facilitator of Organizational Malfeasance",
+      "path": "Strategic Nonfeasance and the Architecture of Corruption- Intentional Dereliction of Duty as a Facilitator of Organizational Malfeasance.pdf",
+      "extension": "pdf",
+      "kind": "pdf",
+      "size_bytes": 121361,
+      "git_blob_sha": "7bd86b9cf49a463cb422666b313ea2336285b78f"
+    },
+    {
+      "title": "Systemic Asymmetries in Tri-Planetary Jurisprudence- An Interstellar Sociological Audit",
+      "path": "Systemic Asymmetries in Tri-Planetary Jurisprudence- An Interstellar Sociological Audit.pdf",
+      "extension": "pdf",
+      "kind": "pdf",
+      "size_bytes": 85236,
+      "git_blob_sha": "fb0dc171dface0ca6054443d5fdb8b98789e2a0d"
+    },
+    {
+      "title": "Systems Design and Engineering - Chapter 12 - Recognition Comprehension and the Engineering Meaning of Noticing",
+      "path": "Systems Design and Engineering - Chapter 12 - Recognition Comprehension and the Engineering Meaning of Noticing.pdf",
+      "extension": "pdf",
+      "kind": "pdf",
+      "size_bytes": 86856,
+      "git_blob_sha": "64f0d313d161d653142141685667b5aa038a7d35"
+    },
+    {
+      "title": "Technical Specification- Multiplexed Entanglement Mesh (MEM) (1)",
+      "path": "Technical Specification- Multiplexed Entanglement Mesh (MEM) (1).pdf",
+      "extension": "pdf",
+      "kind": "pdf",
+      "size_bytes": 93448,
+      "git_blob_sha": "eca2d4c91ef8b10c12433071e254f42eefdff0a0"
+    },
+    {
+      "title": "The Alchemy of Anomie- Gargamel, Systemic Fixation, and the Failure of Deterrence in Fictional Ecosystems",
+      "path": "The Alchemy of Anomie- Gargamel, Systemic Fixation, and the Failure of Deterrence in Fictional Ecosystems.pdf",
+      "extension": "pdf",
+      "kind": "pdf",
+      "size_bytes": 97299,
+      "git_blob_sha": "2c2c097e35d1dcb2aa14a8f41c596ebaf00b2952"
+    },
+    {
+      "title": "The Aliasing of Adversarial Action- Disentangling Distributed Swarm Offensives from Single-Source Cyber Streams through High-Fidelity Telemetry",
+      "path": "The Aliasing of Adversarial Action- Disentangling Distributed Swarm Offensives from Single-Source Cyber Streams through High-Fidelity Telemetry.pdf",
+      "extension": "pdf",
+      "kind": "pdf",
+      "size_bytes": 96347,
+      "git_blob_sha": "85afe36c662579624c62816a4f65957d466b8d9d"
+    },
+    {
+      "title": "The Anchor of Civil Society- The Rule of Law as a Bulwark Against Extreme Disorder and Terrorism",
+      "path": "The Anchor of Civil Society- The Rule of Law as a Bulwark Against Extreme Disorder and Terrorism.pdf",
+      "extension": "pdf",
+      "kind": "pdf",
+      "size_bytes": 94260,
+      "git_blob_sha": "6f7940a3a5ce2c9d37ba858e8c057de799f1ae20"
+    },
+    {
+      "title": "The Architecture of Artifice- Structural Dynamics and Implications of Pretextual Conspiracy",
+      "path": "The Architecture of Artifice- Structural Dynamics and Implications of Pretextual Conspiracy.pdf",
+      "extension": "pdf",
+      "kind": "pdf",
+      "size_bytes": 98824,
+      "git_blob_sha": "059e8f14e19117124eeeada618d3ea6d8192a6cd"
+    },
+    {
+      "title": "The Architecture of Concealment- Social Consequences and Relational Disassociation Arising from Compounded Moral Transgressions",
+      "path": "The Architecture of Concealment- Social Consequences and Relational Disassociation Arising from Compounded Moral Transgressions.pdf",
+      "extension": "pdf",
+      "kind": "pdf",
+      "size_bytes": 109125,
+      "git_blob_sha": "0b401d99d0cba42746858f9ad80456c2a1367a00"
+    },
+    {
+      "title": "The Architecture of Engineered Ignorance- Parallels Between Adversary Information Control and Skewed Large Language Models",
+      "path": "The Architecture of Engineered Ignorance- Parallels Between Adversary Information Control and Skewed Large Language Models.pdf",
+      "extension": "pdf",
+      "kind": "pdf",
+      "size_bytes": 87297,
+      "git_blob_sha": "97eed75d134649d63e997f95e8bb6068163b2e22"
+    },
+    {
+      "title": "The Architecture of Omertà- Co-Offending, Leverage, and the Weaponization of Guilt in Criminal Networks",
+      "path": "The Architecture of Omertà- Co-Offending, Leverage, and the Weaponization of Guilt in Criminal Networks.pdf",
+      "extension": "pdf",
+      "kind": "pdf",
+      "size_bytes": 135621,
+      "git_blob_sha": "c070cedea1961955f3ceb3c9808fc1b7bc37b191"
+    },
+    {
+      "title": "The Architecture of Strategic Deception- The Criminal Information Broker as a Market Maker of _High-Risk Intelligence_",
+      "path": "The Architecture of Strategic Deception- The Criminal Information Broker as a Market Maker of _High-Risk Intelligence_.pdf",
+      "extension": "pdf",
+      "kind": "pdf",
+      "size_bytes": 105586,
+      "git_blob_sha": "22f5b6bf3032d65f6b6bb931be49a74f416bd517"
+    },
+    {
+      "title": "The Autotoxic Underworld- Endogenous Data Poisoning and Information Asymmetry in Illicit Networks",
+      "path": "The Autotoxic Underworld- Endogenous Data Poisoning and Information Asymmetry in Illicit Networks.pdf",
+      "extension": "pdf",
+      "kind": "pdf",
+      "size_bytes": 118023,
+      "git_blob_sha": "76b2a6eb658b3346d5326ed8d8bf035fdd81db3c"
+    },
+    {
+      "title": "The Calcium Signal_ Molecular Orchestration of Human Egg Activation and Polyspermy Prevention",
+      "path": "The Calcium Signal_ Molecular Orchestration of Human Egg Activation and Polyspermy Prevention.pdf",
+      "extension": "pdf",
+      "kind": "pdf",
+      "size_bytes": 5941232,
+      "git_blob_sha": "c9557278d8375bc2321da8abb1d1c7c3d844d4a9"
+    },
+    {
+      "title": "The Covert Remediation Paradox- Information Redaction, Root-Cause Recognition, and the Architecture of Internal Correction",
+      "path": "The Covert Remediation Paradox- Information Redaction, Root-Cause Recognition, and the Architecture of Internal Correction.pdf",
+      "extension": "pdf",
+      "kind": "pdf",
+      "size_bytes": 101388,
+      "git_blob_sha": "1ff531ca16c0298c396614a28087ad0906fcb3cc"
+    },
+    {
+      "title": "The Criminology of Ignorance- How Offender Misunderstanding Produces Preventable Harms and Why Criminal Justice Must Account for It",
+      "path": "The Criminology of Ignorance- How Offender Misunderstanding Produces Preventable Harms and Why Criminal Justice Must Account for It.pdf",
+      "extension": "pdf",
+      "kind": "pdf",
+      "size_bytes": 88251,
+      "git_blob_sha": "7e2a29b20bbdbbc3449d31738821711cf640b89c"
+    },
+    {
+      "title": "The Crucible of Conscience Integrity as a Revolutionary Catalyst",
+      "path": "The Crucible of Conscience Integrity as a Revolutionary Catalyst.pdf",
+      "extension": "pdf",
+      "kind": "pdf",
+      "size_bytes": 256100,
+      "git_blob_sha": "48940e0c1fdf5d13ad1fcf0a4f9cbc0a8d2d91ec"
+    },
+    {
+      "title": "The Digital Enterprise Matrix- Modeling Information Networks and Device Collections as Business Organizations for Knowledge Production",
+      "path": "The Digital Enterprise Matrix- Modeling Information Networks and Device Collections as Business Organizations for Knowledge Production.pdf",
+      "extension": "pdf",
+      "kind": "pdf",
+      "size_bytes": 106755,
+      "git_blob_sha": "34a683080b74f7f6b3ef047029b380c8a90a267f"
+    },
+    {
+      "title": "The Economics of Deceit: Desperation and the Fabrication of Intelligence in the Criminal Underworld",
+      "path": "The Economics of Deceit: Desperation and the Fabrication of Intelligence in the Criminal Underworld.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 8410,
+      "git_blob_sha": "52b8e011e6a1be0e7eb28ac0be9061ede6f30384"
+    },
+    {
+      "title": "The Illusion of Immunity",
+      "path": "The Illusion of Immunity.pdf",
+      "extension": "pdf",
+      "kind": "pdf",
+      "size_bytes": 101135,
+      "git_blob_sha": "31cf31a249c9b2f3672b4966d3c20ab805277cb7"
+    },
+    {
+      "title": "The MRP Library - Parametrized Workflow (1)",
+      "path": "The MRP Library - Parametrized Workflow (1).pdf",
+      "extension": "pdf",
+      "kind": "pdf",
+      "size_bytes": 82319,
+      "git_blob_sha": "403d24d5faa0652342b00ca15701022432da2de3"
+    },
+    {
+      "title": "The Mechanics of Post-Detection Negotiation and the _Protector_ Dynamic (Criminology)",
+      "path": "The Mechanics of Post-Detection Negotiation and the _Protector_ Dynamic (Criminology).pdf",
+      "extension": "pdf",
+      "kind": "pdf",
+      "size_bytes": 102345,
+      "git_blob_sha": "d10dc8999c08ee3e8d3cb2eb0fab73093794ed21"
+    },
+    {
+      "title": "The Multiplicity Illusion- A Security Briefing on Fraudulent Duplication of Location Records in Government and Organizational Databases",
+      "path": "The Multiplicity Illusion- A Security Briefing on Fraudulent Duplication of Location Records in Government and Organizational Databases.pdf",
+      "extension": "pdf",
+      "kind": "pdf",
+      "size_bytes": 89241,
+      "git_blob_sha": "ff29362d02f7418777343cfd86fb4a750964b7b3"
+    },
+    {
+      "title": "The Parasitic Architecture- Internal Resource Diversion and Organizational Subversion in Hierarchical Criminal Entities",
+      "path": "The Parasitic Architecture- Internal Resource Diversion and Organizational Subversion in Hierarchical Criminal Entities.pdf",
+      "extension": "pdf",
+      "kind": "pdf",
+      "size_bytes": 106097,
+      "git_blob_sha": "2049c60e3914ed47b287bb042c7947d90e3bae93"
+    },
+    {
+      "title": "The Problem of Event Conflation in High-Speed Cyber Systems- Theoretical Framework and Practical Implications",
+      "path": "The Problem of Event Conflation in High-Speed Cyber Systems- Theoretical Framework and Practical Implications.pdf",
+      "extension": "pdf",
+      "kind": "pdf",
+      "size_bytes": 56583,
+      "git_blob_sha": "5c7b4195be13e9e252c6b90cd5168c7e72a88bce"
+    },
+    {
+      "title": "The Right Kind of Unscannable Outsiders - Trusted Too Much Instead Of Verified By Ancestry",
+      "path": "The Right Kind of Unscannable Outsiders - Trusted Too Much Instead Of Verified By Ancestry.pdf",
+      "extension": "pdf",
+      "kind": "pdf",
+      "size_bytes": 86554,
+      "git_blob_sha": "5f3dcff34aa9ce259ad204e9e9a1bcc2ed93bcfa"
+    },
+    {
+      "title": "The Scalar Dynamics of Information Fidelity- Operational Effectiveness from Micro-Nodes to Societal Systems",
+      "path": "The Scalar Dynamics of Information Fidelity- Operational Effectiveness from Micro-Nodes to Societal Systems.pdf",
+      "extension": "pdf",
+      "kind": "pdf",
+      "size_bytes": 97299,
+      "git_blob_sha": "e7d56f57b5123d9383bb9dcec07019d27438fcdf"
+    },
+    {
+      "title": "The Semantic Cascade- Architectural Failures and Unintended Consequences in Context-Blind Data Redaction",
+      "path": "The Semantic Cascade- Architectural Failures and Unintended Consequences in Context-Blind Data Redaction.pdf",
+      "extension": "pdf",
+      "kind": "pdf",
+      "size_bytes": 106901,
+      "git_blob_sha": "44e66e07608e62c06923ca4b5a3ff6ff2cbe46e2"
+    },
+    {
+      "title": "The Semantics of Status- Performative Jargon and the Illusion of Competence in Closed Social Networks",
+      "path": "The Semantics of Status- Performative Jargon and the Illusion of Competence in Closed Social Networks.pdf",
+      "extension": "pdf",
+      "kind": "pdf",
+      "size_bytes": 88722,
+      "git_blob_sha": "65ed18563ae321776b23fe6209f951de1a822418"
+    },
+    {
+      "title": "The Strategic Ignorance Fallacy- Why an Adversary’s Misunderstanding Is Not Automatically Beneficial in Military Conflict",
+      "path": "The Strategic Ignorance Fallacy- Why an Adversary’s Misunderstanding Is Not Automatically Beneficial in Military Conflict.pdf",
+      "extension": "pdf",
+      "kind": "pdf",
+      "size_bytes": 82733,
+      "git_blob_sha": "407a6030c9e0554c2b626cd1aa859addc6d403ae"
+    },
+    {
+      "title": "The Structural Dynamics of Information Flow- Vertical and Horizontal Reporting as Determinants of Organizational Health, Productivity, and Survival",
+      "path": "The Structural Dynamics of Information Flow- Vertical and Horizontal Reporting as Determinants of Organizational Health, Productivity, and Survival.pdf",
+      "extension": "pdf",
+      "kind": "pdf",
+      "size_bytes": 99029,
+      "git_blob_sha": "0b027dfa59e6e76272a669dca7d31d269ef8b9c0"
+    },
+    {
+      "title": "The Unbraided Rope- Multiple Organizations Manipulating the Same External Assets and Competing With Each Other",
+      "path": "The Unbraided Rope- Multiple Organizations Manipulating the Same External Assets and Competing With Each Other.pdf",
+      "extension": "pdf",
+      "kind": "pdf",
+      "size_bytes": 42947,
+      "git_blob_sha": "daf5e453ca66e0eddce9b5f9c62231cd97f01f7d"
+    },
+    {
+      "title": "The Vanguard of Subversion- Analyzing the Definitional Nexus Between Foreign Lobbying and Treasonous Conduct",
+      "path": "The Vanguard of Subversion- Analyzing the Definitional Nexus Between Foreign Lobbying and Treasonous Conduct.pdf",
+      "extension": "pdf",
+      "kind": "pdf",
+      "size_bytes": 105223,
+      "git_blob_sha": "37e269121ef566c2707520a636d53b9a846481d7"
+    },
+    {
+      "title": "The _False Invader_ Paradigm_ Systemic Societal Collapse via Mass Deauthentication and Active Aggressive Cyber-Physical Responses",
+      "path": "The _False Invader_ Paradigm_ Systemic Societal Collapse via Mass Deauthentication and Active Aggressive Cyber-Physical Responses.pdf",
+      "extension": "pdf",
+      "kind": "pdf",
+      "size_bytes": 68640,
+      "git_blob_sha": "1b75252729b246e43b59c369ff40aee84096e9f1"
+    },
+    {
+      "title": "The-Merit-of-Reviewing-Organizational-Procedures-for-New-Entrants (1)",
+      "path": "The-Merit-of-Reviewing-Organizational-Procedures-for-New-Entrants (1).pdf",
+      "extension": "pdf",
+      "kind": "pdf",
+      "size_bytes": 65064,
+      "git_blob_sha": "0d61579e01746138e26d1f4e28c7059573220fc5"
+    },
+    {
+      "title": "The_Deception_Chain_The Duty_to_Record_And_The_Duty_to_Investigate",
+      "path": "The_Deception_Chain_The Duty_to_Record_And_The_Duty_to_Investigate.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 48569,
+      "git_blob_sha": "551ee9aff78aafdcfc51228c9b6381974f9c0e49"
+    },
+    {
+      "title": "Threat Model-_Fraudulent_Historical_Baseline_or_Negative_Template_Attack",
+      "path": "Threat Model-_Fraudulent_Historical_Baseline_or_Negative_Template_Attack.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 6999,
+      "git_blob_sha": "6effa3f63e3fdcd5b883fb06a2ef271818c3648f"
+    },
+    {
+      "title": "Title- Narratives of Creation, Perceived Control, and Technological Entitlement- A Theoretical Analysis of Propagated Claims and Logical Overreach",
+      "path": "Title- Narratives of Creation, Perceived Control, and Technological Entitlement- A Theoretical Analysis of Propagated Claims and Logical Overreach.pdf",
+      "extension": "pdf",
+      "kind": "pdf",
+      "size_bytes": 89573,
+      "git_blob_sha": "9f3c484d4bf6ed160c12fc2bd851ae1ebb4c4f74"
+    },
+    {
+      "title": "Title: Narratives of Creation, Perceived Control, and Technological Entitlement: A Theoretical Analysis of Propagated Claims and Logical Overreach",
+      "path": "Title: Narratives of Creation, Perceived Control, and Technological Entitlement: A Theoretical Analysis of Propagated Claims and Logical Overreach.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 11174,
+      "git_blob_sha": "118e7de8dbcf96909a4ef1dc467de8a3fa7b26d2"
+    },
+    {
+      "title": "Tri‑Fold Brochure_Precious‑Metal Misuse & Community Safety_A Community Information Guide",
+      "path": "Tri‑Fold Brochure_Precious‑Metal Misuse & Community Safety_A Community Information Guide.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 4059,
+      "git_blob_sha": "b062766b2740b132a130169639db2f4032eeb2a9"
+    },
+    {
+      "title": "Two‑Page Executive Brief - Precious‑Metal–Enabled Criminal Relocation: Threat Overview, Intelligence Gaps, and Policy Priorities",
+      "path": "Two‑Page Executive Brief - Precious‑Metal–Enabled Criminal Relocation: Threat Overview, Intelligence Gaps, and Policy Priorities.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 6294,
+      "git_blob_sha": "2fd4f00ffcc51735c304ae64ce87182c1e94205f"
+    },
+    {
+      "title": "Utilization_of_Company_Financial_Instruments_for_Unauthorized_Personal_Purchases_-_Remediation_and_Prevention_Policies",
+      "path": "Utilization_of_Company_Financial_Instruments_for_Unauthorized_Personal_Purchases_-_Remediation_and_Prevention_Policies.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 4108,
+      "git_blob_sha": "ebb9b729619044eb73b913e589bc2f36e37a4b88"
+    },
+    {
+      "title": "Weaponizing the Shield- Adversarial Induction of Security Lockdowns and Clearance Restrictions as an Asymmetric Denial Strategy",
+      "path": "Weaponizing the Shield- Adversarial Induction of Security Lockdowns and Clearance Restrictions as an Asymmetric Denial Strategy.pdf",
+      "extension": "pdf",
+      "kind": "pdf",
+      "size_bytes": 108705,
+      "git_blob_sha": "7004c9626965e0d9c8edec4f58e9781eccc87ae0"
+    },
+    {
+      "title": "Whitepaper- Synthetic Reality and the Architecture of Perpetual Crisis",
+      "path": "Whitepaper- Synthetic Reality and the Architecture of Perpetual Crisis.pdf",
+      "extension": "pdf",
+      "kind": "pdf",
+      "size_bytes": 99105,
+      "git_blob_sha": "d3bb52fb9da8c3d31d91c7a26eac1bab018fd461"
+    },
+    {
+      "title": "_Full+Zero-Misclassification+System+Architecture+Retrofit+Plan+-+Detailed+Version",
+      "path": "_Full+Zero-Misclassification+System+Architecture+Retrofit+Plan+-+Detailed+Version.pdf",
+      "extension": "pdf",
+      "kind": "pdf",
+      "size_bytes": 45776,
+      "git_blob_sha": "03cf7cad7882d111f925e025e6503c2c4745620c"
+    },
+    {
+      "title": "__init__",
+      "path": "__init__.py",
+      "extension": "py",
+      "kind": "text",
+      "size_bytes": 0,
+      "git_blob_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "title": "absolute_rule_in_deserted_areas",
+      "path": "absolute_rule_in_deserted_areas.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 286,
+      "git_blob_sha": "fe86f48ddb3b3ff34f5d5755dac980124492d80c"
+    },
+    {
+      "title": "agency_authority_and_the_binding_power_of_delegated_speech",
+      "path": "agency_authority_and_the_binding_power_of_delegated_speech.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 7215,
+      "git_blob_sha": "eb0945647727839266fe8d3b618d7d0a7a3a649d"
+    },
+    {
+      "title": "ai-generated_communications_and_the_law_of_attribution",
+      "path": "ai-generated_communications_and_the_law_of_attribution.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 6186,
+      "git_blob_sha": "a164d2d281a6b726089305372468f1a6c22743b2"
+    },
+    {
+      "title": "annotated_visual_diagram_of_ASTA-TP_systerm",
+      "path": "annotated_visual_diagram_of_ASTA-TP_systerm.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 3778,
+      "git_blob_sha": "684810d6271caf08febdd1267dedfbf616bdb466"
+    },
+    {
+      "title": "anomalies_and_unsusual_conditions_aprehension_and_structured_responses",
+      "path": "anomalies_and_unsusual_conditions_aprehension_and_structured_responses.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 10535,
+      "git_blob_sha": "4f640ef301b823c49f7b4471f1192bbdab51bb94"
+    },
+    {
+      "title": "anomaly_operating_system_blueprint",
+      "path": "anomaly_operating_system_blueprint.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 8971,
+      "git_blob_sha": "18747f60741bfa6e14d96d8ff197cabd60fe6190"
+    },
+    {
+      "title": "anomaly_operating_system_v_1-0",
+      "path": "anomaly_operating_system_v_1-0.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 8163,
+      "git_blob_sha": "af9747977f4ca0c50bc3e0af6b5e025f6825b756"
+    },
+    {
+      "title": "attacker_goals_and_tactics_to_trigger_mass_false_identification_as_unauthorized_or_unfriendly_users",
+      "path": "attacker_goals_and_tactics_to_trigger_mass_false_identification_as_unauthorized_or_unfriendly_users.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 4003,
+      "git_blob_sha": "a5ea6b08b3b52908d6688433c621021be01911a5"
+    },
+    {
+      "title": "attacks_deauthenticating_users_or_devices_to_enable_malicious_activity_in_their_absence",
+      "path": "attacks_deauthenticating_users_or_devices_to_enable_malicious_activity_in_their_absence.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 3272,
+      "git_blob_sha": "52dc01752c19469f994f7c617c0baa8e345fe729"
+    },
+    {
+      "title": "attacks_in_technology_where_instructions_or_policies_are_substituted_after_a_device_or_user_has_been_deauthenticated",
+      "path": "attacks_in_technology_where_instructions_or_policies_are_substituted_after_a_device_or_user_has_been_deauthenticated.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 3060,
+      "git_blob_sha": "75aefc45fd539f6947d6b86a470bd5e7e98fb40f"
+    },
+    {
+      "title": "atypical_procedures_as_indicators_of_anomalous_circumstances_-_a_framework",
+      "path": "atypical_procedures_as_indicators_of_anomalous_circumstances_-_a_framework.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 25493,
+      "git_blob_sha": "052bb250ef1d7344bb03cdc7a548966396a92ce2"
+    },
+    {
+      "title": "authentication_continuity_and_trust_continuity_disruption_and_state-transition_exploitation_attacks",
+      "path": "authentication_continuity_and_trust_continuity_disruption_and_state-transition_exploitation_attacks.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 7681,
+      "git_blob_sha": "c9899ca16c10ae544b4d276dfc58cef4e07f07ad"
+    },
+    {
+      "title": "authentication_continuity_disruption_and_trust-state_transition_exploitation-_a_framework_for_analyzing_indirect_deauthentication_and_cascading_trust_failures",
+      "path": "authentication_continuity_disruption_and_trust-state_transition_exploitation-_a_framework_for_analyzing_indirect_deauthentication_and_cascading_trust_failures.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 11545,
+      "git_blob_sha": "5ab1acc30a5460c14faf52657446de6e32115a5b"
+    },
+    {
+      "title": "cli",
+      "path": "cli.py",
+      "extension": "py",
+      "kind": "text",
+      "size_bytes": 705,
+      "git_blob_sha": "d2432572cfc2021e3609c027dc449d7c04bfeded"
+    },
+    {
+      "title": "collapse_of_concealment_exclusivity_lemma_-_control-concealment_graph",
+      "path": "collapse_of_concealment_exclusivity_lemma_-_control-concealment_graph.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 4862,
+      "git_blob_sha": "24ba61ce533e73d1920f7bdedcb4647487832bf9"
+    },
+    {
+      "title": "collapse_of_observational_exclusivity_and_systems_diagram-_the_observer_graph",
+      "path": "collapse_of_observational_exclusivity_and_systems_diagram-_the_observer_graph.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 3570,
+      "git_blob_sha": "67601c5117ab3934b60a6a5af20cf03a2e77a89c"
+    },
+    {
+      "title": "collapse_of_prediction_-_expectation_exclusivity",
+      "path": "collapse_of_prediction_-_expectation_exclusivity.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 1686,
+      "git_blob_sha": "78bcb48c5c219492b43576bc774c45886e6bf7ad"
+    },
+    {
+      "title": "communication_theory_and_the_limits_of_intent_transmission",
+      "path": "communication_theory_and_the_limits_of_intent_transmission.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 6682,
+      "git_blob_sha": "66a5b10cf546fad98a1342ae8e4a36b2a080e818"
+    },
+    {
+      "title": "community_safety_notice",
+      "path": "community_safety_notice.png",
+      "extension": "png",
+      "kind": "file",
+      "size_bytes": 997162,
+      "git_blob_sha": "ecf32c63d069c37818cc9d5137101801f02cf531"
+    },
+    {
+      "title": "community_safety_poster_-_precious-metal misuse-_what _our_community_should_know",
+      "path": "community_safety_poster_-_precious-metal misuse-_what _our_community_should_know.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 2757,
+      "git_blob_sha": "8248951e157f95f3b33f5cc6d97e528b39ebdb09"
+    },
+    {
+      "title": "composition_of_communications_without_review_by_those_directing_production_of_the_communications",
+      "path": "composition_of_communications_without_review_by_those_directing_production_of_the_communications.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 2811,
+      "git_blob_sha": "71c0988f7eb8489125dd7dfe049b32f17431661e"
+    },
+    {
+      "title": "conspiracy_to_divert_assets_slated_for_retirement",
+      "path": "conspiracy_to_divert_assets_slated_for_retirement.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 6400,
+      "git_blob_sha": "0879ac393009053840de9d73b97e0a8d8a101636"
+    },
+    {
+      "title": "continuous_identification_stream_disconnection_and_connected_logic_and_settings_deletion_or_quarantine_denial_of_service_and_deauthentication_attacks",
+      "path": "continuous_identification_stream_disconnection_and_connected_logic_and_settings_deletion_or_quarantine_denial_of_service_and_deauthentication_attacks.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 1087,
+      "git_blob_sha": "a1a175909189258ffbc21bafd0d53e9fb246290b"
+    },
+    {
+      "title": "control_graph_for_multi-actor_ci_-_humint_environments",
+      "path": "control_graph_for_multi-actor_ci_-_humint_environments.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 4731,
+      "git_blob_sha": "80a4008d18ea1d32723f7e2ccd79334f02b7d7cf"
+    },
+    {
+      "title": "corruption_coercive_neurotechnology_and_the_fiction_of_\"non-sentient_sentient-like_proxies\"-_an_academic_analysis",
+      "path": "corruption_coercive_neurotechnology_and_the_fiction_of_\"non-sentient_sentient-like_proxies\"-_an_academic_analysis.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 8860,
+      "git_blob_sha": "b456c55513690121145b4d5b8875ef3fc519b28d"
+    },
+    {
+      "title": "counterintelligence_playbook-_temporal_infiltration_actors",
+      "path": "counterintelligence_playbook-_temporal_infiltration_actors.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 6715,
+      "git_blob_sha": "783966575ee1eacb024485143b2a08dd0466ea89"
+    },
+    {
+      "title": "covering_perceptions_of_advanced_technology_on_this_instance_of_this_planet",
+      "path": "covering_perceptions_of_advanced_technology_on_this_instance_of_this_planet.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 555,
+      "git_blob_sha": "72428beee73b0aba051367e2b297bdaf9d4507c4"
+    },
+    {
+      "title": "data_linkage_attack",
+      "path": "data_linkage_attack.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 7878,
+      "git_blob_sha": "c71307b9f671df0ddb4e5069c84e2ce868b22dd7"
+    },
+    {
+      "title": "deauthentication_cascades_as_a_global_security_risk",
+      "path": "deauthentication_cascades_as_a_global_security_risk.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 7772,
+      "git_blob_sha": "a3fc9dfa8c80b9599dce648861c89a0317a90543"
+    },
+    {
+      "title": "defending_the_dark_arts-_inmate_mobilization_via_protection_of_illicit_intellectual_property_as_an_evasion_strategy",
+      "path": "defending_the_dark_arts-_inmate_mobilization_via_protection_of_illicit_intellectual_property_as_an_evasion_strategy.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 5711,
+      "git_blob_sha": "4c5189c0342d6c75c83c086f4ecef5b79802c5bf"
+    },
+    {
+      "title": "delegated_communications_papers_and_outlines",
+      "path": "delegated_communications_papers_and_outlines.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 6115,
+      "git_blob_sha": "b7d591cb0c7b8edef32e51e02cb63717b9ff0b2d"
+    },
+    {
+      "title": "delegation_in_the_workplace-_risk_governance_and_communication_drift",
+      "path": "delegation_in_the_workplace-_risk_governance_and_communication_drift.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 6100,
+      "git_blob_sha": "c1564a04e5781b1b35e446b2613e2d281a31432c"
+    },
+    {
+      "title": "detection_compiler.py",
+      "path": "detection_compiler.py.pdf",
+      "extension": "pdf",
+      "kind": "pdf",
+      "size_bytes": 129957,
+      "git_blob_sha": "c635ce4cf47d0da98258e47f1dd2ef0e2196bf1f"
+    },
+    {
+      "title": "device_and_data_system_logging_anomaly_detection_frameworks",
+      "path": "device_and_data_system_logging_anomaly_detection_frameworks.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 7170,
+      "git_blob_sha": "f25b5d927d7f29f8fffb7d47fb90b026594ae979"
+    },
+    {
+      "title": "dictated_but_not_read_-_historical_precedents_for_modern_delegation",
+      "path": "dictated_but_not_read_-_historical_precedents_for_modern_delegation.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 6595,
+      "git_blob_sha": "51a0d2f246e4bb0dad261d27b05e9e8b8132f809"
+    },
+    {
+      "title": "domestic_use_of_the_united_states_armed_forces-_existing_authorities_and_existing_legal_prohibitions_and_limits",
+      "path": "domestic_use_of_the_united_states_armed_forces-_existing_authorities_and_existing_legal_prohibitions_and_limits.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 60544,
+      "git_blob_sha": "c6e370e2ec08ac90bb08bd2347d127a4d31f0df4"
+    },
+    {
+      "title": "duplicated_circumstances_in_synthetic_form_used_to_violate_requirements_for_probable_cause",
+      "path": "duplicated_circumstances_in_synthetic_form_used_to_violate_requirements_for_probable_cause.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 546,
+      "git_blob_sha": "cfb9b71e74e6ccc5a453015baa4cc5d016a38d2b"
+    },
+    {
+      "title": "duplicating-planet-earths-universe",
+      "path": "duplicating-planet-earths-universe.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 198,
+      "git_blob_sha": "2565aefbc9bf8c256edfc582382d9cdb7bc2fdc5"
+    },
+    {
+      "title": "embezzlement_from_a_criminal_organization",
+      "path": "embezzlement_from_a_criminal_organization.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 904,
+      "git_blob_sha": "ca5ecc1a1f3e646f78b632e4cec5b40d5099fa90"
+    },
+    {
+      "title": "executive_summary-_the_five_collapses_framework",
+      "path": "executive_summary-_the_five_collapses_framework.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 2800,
+      "git_blob_sha": "ac20c8da8ea1a2b24cb1120a7e6cfa4e7526322a"
+    },
+    {
+      "title": "exif",
+      "path": "exif.py",
+      "extension": "py",
+      "kind": "text",
+      "size_bytes": 3065,
+      "git_blob_sha": "f8cf3cf8cf66485dea82b494e5ae848c3331dccb"
+    },
+    {
+      "title": "expectation_graph_for_ci_-_humint",
+      "path": "expectation_graph_for_ci_-_humint.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 5706,
+      "git_blob_sha": "3a438f9e9f3a9ca5ea4c3fde8a4e04790c324c6d"
+    },
+    {
+      "title": "exploiting_third-party_trust_via_external_group_impersonation-triggering_local_system_responses",
+      "path": "exploiting_third-party_trust_via_external_group_impersonation-triggering_local_system_responses.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 6026,
+      "git_blob_sha": "4832de0e3d630a05aaeaba02f56ad5bc18c18d2d"
+    },
+    {
+      "title": "exploiting_thrid_party_trust_mechanisms-_fraud-induced_deauthentication_and_related_threats",
+      "path": "exploiting_thrid_party_trust_mechanisms-_fraud-induced_deauthentication_and_related_threats.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 5998,
+      "git_blob_sha": "8bfd82c281f5bcea1e9263f1de9d669e23a69f22"
+    },
+    {
+      "title": "financial_flows_anomaly_workflow",
+      "path": "financial_flows_anomaly_workflow.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 7071,
+      "git_blob_sha": "c77ff5fdd6bc89faafecd8f854a42ba0ac95a43f"
+    },
+    {
+      "title": "frameworks_for_responsibility_related_to_communications_directed_to_be_produced",
+      "path": "frameworks_for_responsibility_related_to_communications_directed_to_be_produced.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 3980,
+      "git_blob_sha": "b1f1e54193c046918d7762d05fabe947b2f461e7"
+    },
+    {
+      "title": "fraudulent_energy_weapon_deployment_post-incident_response_playbook",
+      "path": "fraudulent_energy_weapon_deployment_post-incident_response_playbook.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 6100,
+      "git_blob_sha": "1046555edb9f67966edb50309d14dc143691a2d5"
+    },
+    {
+      "title": "game-world-fraud",
+      "path": "game-world-fraud.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 549,
+      "git_blob_sha": "18be905c508b4ab50457eb277b7dccecd396da07"
+    },
+    {
+      "title": "game-worlds-where-there-are-no-laws-or-citizens",
+      "path": "game-worlds-where-there-are-no-laws-or-citizens.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 598,
+      "git_blob_sha": "c15021d85ea3fa9cd789539f24749f40e0ed8d1c"
+    },
+    {
+      "title": "game_world_fraud",
+      "path": "game_world_fraud.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 549,
+      "git_blob_sha": "18be905c508b4ab50457eb277b7dccecd396da07"
+    },
+    {
+      "title": "game_worlds_where_there_are_no_laws_or_citizens",
+      "path": "game_worlds_where_there_are_no_laws_or_citizens.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 598,
+      "git_blob_sha": "c15021d85ea3fa9cd789539f24749f40e0ed8d1c"
+    },
+    {
+      "title": "handler_-_informant_-_source_incomplete-information_game",
+      "path": "handler_-_informant_-_source_incomplete-information_game.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 9207,
+      "git_blob_sha": "3917af6647c97951381f13eaa0f71b27b36d3ed2"
+    },
+    {
+      "title": "hypersphere_formulas_1_to_30",
+      "path": "hypersphere_formulas_1_to_30.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 9104,
+      "git_blob_sha": "03dfc917ab574f8410978bffb1574cbdd456d65f"
+    },
+    {
+      "title": "identity_verification",
+      "path": "identity_verification.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 148,
+      "git_blob_sha": "cc4358824324a2991ccee718857f7907b9472ea8"
+    },
+    {
+      "title": "idioms_sayings_and_phrases:_a_conceptual_guidebook_to_various_understandings",
+      "path": "idioms_sayings_and_phrases:_a_conceptual_guidebook_to_various_understandings.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 5086,
+      "git_blob_sha": "ec6163b41ae143b8666913ed7037a6e832f93754"
+    },
+    {
+      "title": "informant_-_handler_bayesian_game",
+      "path": "informant_-_handler_bayesian_game.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 8188,
+      "git_blob_sha": "408c880ae945f9f219db30e259eceecb61347442"
+    },
+    {
+      "title": "instant_solutions_to_complex_longstanding_problems",
+      "path": "instant_solutions_to_complex_longstanding_problems.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 158,
+      "git_blob_sha": "42eead001b85790653f32b6466adb938a436dafa"
+    },
+    {
+      "title": "integrated_framework-_ASTA_and_telepresence_security_model_(ASTA-TP)",
+      "path": "integrated_framework-_ASTA_and_telepresence_security_model_(ASTA-TP).txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 9354,
+      "git_blob_sha": "82a4b46783a7d9d596c6c49111626b01511a6964"
+    },
+    {
+      "title": "intent_agency_and_responsibility_in_human_and_machine-mediated_communication",
+      "path": "intent_agency_and_responsibility_in_human_and_machine-mediated_communication.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 6093,
+      "git_blob_sha": "8d459c0bf4ab6d0f535360febfcee0c5182057d6"
+    },
+    {
+      "title": "interplanetary_security_doctrine",
+      "path": "interplanetary_security_doctrine.pdf",
+      "extension": "pdf",
+      "kind": "pdf",
+      "size_bytes": 23343,
+      "git_blob_sha": "7c215097906d85d64b9800faf70b1cf7774a2a50"
+    },
+    {
+      "title": "interpretation_lemma_for_informant_-_handler_game_and_interpretation_graph-_extended_description",
+      "path": "interpretation_lemma_for_informant_-_handler_game_and_interpretation_graph-_extended_description.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 5427,
+      "git_blob_sha": "8ce346c6553312eb81f8d1269d619fba7dbfe643"
+    },
+    {
+      "title": "kml",
+      "path": "kml.py",
+      "extension": "py",
+      "kind": "text",
+      "size_bytes": 809,
+      "git_blob_sha": "fee90d8a3d258142cc968e922b2492571b1b31b0"
+    },
+    {
+      "title": "law-enforcement_anomaly_framework",
+      "path": "law-enforcement_anomaly_framework.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 9184,
+      "git_blob_sha": "961b18ad21a1471d6fb11f4e960acf0c874e1d13"
+    },
+    {
+      "title": "law_enforcement_and_military_activities",
+      "path": "law_enforcement_and_military_activities.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 2064,
+      "git_blob_sha": "f4cb5515c487bf50bc49287edb4b64b103d7d5fc"
+    },
+    {
+      "title": "leadership_q_-_a-_the_five_collapses_framework",
+      "path": "leadership_q_-_a-_the_five_collapses_framework.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 3467,
+      "git_blob_sha": "d3fa2cc370d0abf6ad6fea718b48e140772d3dc9"
+    },
+    {
+      "title": "leadership_talking_points-_the_five_collapses_framework",
+      "path": "leadership_talking_points-_the_five_collapses_framework.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 3460,
+      "git_blob_sha": "738df1d9ac237b3602f17c0a8599126ac64685b9"
+    },
+    {
+      "title": "legal_responsibility_for_delegated_communications",
+      "path": "legal_responsibility_for_delegated_communications.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 6561,
+      "git_blob_sha": "5f25b4be2721c8c50fabe84db18c882852ffa892"
+    },
+    {
+      "title": "macro-information_topics_and_considerations_and_technology_topics_and_considerations",
+      "path": "macro-information_topics_and_considerations_and_technology_topics_and_considerations.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 243,
+      "git_blob_sha": "f5d8d0ea70a01b2765a41fc3a4b2321bc84e5c3e"
+    },
+    {
+      "title": "main",
+      "path": "main.py",
+      "extension": "py",
+      "kind": "text",
+      "size_bytes": 1068,
+      "git_blob_sha": "a7ae95a9e47e3c9b4c29aa43513241dbcdc16bcf"
+    },
+    {
+      "title": "mathematical_bayesian_game_model_informant_-_handler",
+      "path": "mathematical_bayesian_game_model_informant_-_handler.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 7279,
+      "git_blob_sha": "91a7752a3e33965e3335472d87d14d6cbe2aa7b0"
+    },
+    {
+      "title": "misclassifcation_and_existential_hazards_associated_with_deployment_of_effects_intended_to_remotely_control_non-sentient_life-forms_as_assets_against_enemies_and_or_criminals",
+      "path": "misclassifcation_and_existential_hazards_associated_with_deployment_of_effects_intended_to_remotely_control_non-sentient_life-forms_as_assets_against_enemies_and_or_criminals.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 3867,
+      "git_blob_sha": "02d8c5b6deea4ccbad2cb445cfb59b04d3cfa62f"
+    },
+    {
+      "title": "model_epistemic_accountability_statute",
+      "path": "model_epistemic_accountability_statute.pdf",
+      "extension": "pdf",
+      "kind": "pdf",
+      "size_bytes": 36044,
+      "git_blob_sha": "dc3885347c7256c70860b8e9aed9d65d8fe62ba9"
+    },
+    {
+      "title": "modes_and_methods_of_communicating",
+      "path": "modes_and_methods_of_communicating.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 240,
+      "git_blob_sha": "ca76bef1cb2fbe4d2bff703440e56bd4ec5f9cb8"
+    },
+    {
+      "title": "multiple_effects_mistaken_for_one_continuous_effect",
+      "path": "multiple_effects_mistaken_for_one_continuous_effect.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 214,
+      "git_blob_sha": "1ed803836516f5cd14bf17bd002cf4b947258643"
+    },
+    {
+      "title": "no_observational_exclusivity_-_no_interpretive_exclusivity_-_no_response_exclusivity",
+      "path": "no_observational_exclusivity_-_no_interpretive_exclusivity_-_no_response_exclusivity.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 2527,
+      "git_blob_sha": "1aeddff7dfba144dc38d5b4a498a23df7c738965"
+    },
+    {
+      "title": "no_one_actor_owns_future_risk",
+      "path": "no_one_actor_owns_future_risk.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 4118,
+      "git_blob_sha": "24a9ef40614c9cc4a18da24ac3dd52d5f80b469d"
+    },
+    {
+      "title": "nothing_can_remain_indefinitely_concealed_-_the_sixth_extension",
+      "path": "nothing_can_remain_indefinitely_concealed_-_the_sixth_extension.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 2639,
+      "git_blob_sha": "e99dbcaebf71737bee57d30103762aae6c5bc9e9"
+    },
+    {
+      "title": "ocr",
+      "path": "ocr.py",
+      "extension": "py",
+      "kind": "text",
+      "size_bytes": 1190,
+      "git_blob_sha": "28a96487ed9ddca3510f9342c63f0b5eb922ca90"
+    },
+    {
+      "title": "official_actors_impersonated_to_portray_others_as_illegal",
+      "path": "official_actors_impersonated_to_portray_others_as_illegal.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 245,
+      "git_blob_sha": "178b9939969964f757307135c10d6ec8598dd60e"
+    },
+    {
+      "title": "official_functions_and_responsibilities_as_contrasted_with_not_being_associated_with_official_functions_and_responsibilities",
+      "path": "official_functions_and_responsibilities_as_contrasted_with_not_being_associated_with_official_functions_and_responsibilities.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 26982,
+      "git_blob_sha": "f912c0fc73c274dd57fe34aac71f80ac49199ae7"
+    },
+    {
+      "title": "parser",
+      "path": "parser.py",
+      "extension": "py",
+      "kind": "text",
+      "size_bytes": 4755,
+      "git_blob_sha": "7c9fcc66bcd0677342b66eeba7f490387a8bfbff"
+    },
+    {
+      "title": "persistence_of_social_behavior_and_the_establishment_of_patterns",
+      "path": "persistence_of_social_behavior_and_the_establishment_of_patterns.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 53397,
+      "git_blob_sha": "1c3773a2f5f69c8984ea6627fa043057eb396581"
+    },
+    {
+      "title": "physical_hard_drive_space",
+      "path": "physical_hard_drive_space.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 717,
+      "git_blob_sha": "149f910ed6586f568e9ebffcc02e19359fbee546"
+    },
+    {
+      "title": "pipeline",
+      "path": "pipeline.py",
+      "extension": "py",
+      "kind": "text",
+      "size_bytes": 2347,
+      "git_blob_sha": "57ae4fe4e4594aee0a64f13ef31a41e85db988da"
+    },
+    {
+      "title": "planet_earth_universe",
+      "path": "planet_earth_universe.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 198,
+      "git_blob_sha": "2565aefbc9bf8c256edfc582382d9cdb7bc2fdc5"
+    },
+    {
+      "title": "political_control",
+      "path": "political_control.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 432,
+      "git_blob_sha": "3f46e9235d1f1722a216888b666f1efcee6ae3b3"
+    },
+    {
+      "title": "potential_abuses_or_misuses_noted_associated_with_utilizing_mind_control_effects_to_remotely_control_non-sentient_life-forms_as_assets",
+      "path": "potential_abuses_or_misuses_noted_associated_with_utilizing_mind_control_effects_to_remotely_control_non-sentient_life-forms_as_assets.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 3404,
+      "git_blob_sha": "6f496d472561104f9983c6f8e38aa9438f7733d3"
+    },
+    {
+      "title": "predicted_generalized_responses_from_law_enforcement_military_or_security_organizations_asked_to_deploy_energy_signature_targeting_weapons_through_fraudulent_or_inaccurate_data",
+      "path": "predicted_generalized_responses_from_law_enforcement_military_or_security_organizations_asked_to_deploy_energy_signature_targeting_weapons_through_fraudulent_or_inaccurate_data.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 5281,
+      "git_blob_sha": "e5aeda2cb9eb82dc6affcc5b90fdb00ee25e384e"
+    },
+    {
+      "title": "psychological_manipulation_tactics_and_scams_-_triangulation_gaslighting_by_proxy_and_social_proof_manipulation",
+      "path": "psychological_manipulation_tactics_and_scams_-_triangulation_gaslighting_by_proxy_and_social_proof_manipulation.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 3162,
+      "git_blob_sha": "953b0996a97d7a8ca9aea58cad2a983964c537ad"
+    },
+    {
+      "title": "public-facing_body-double_-_disguised_true_government_official_as_guard_against_terrorism's_potential_for_success",
+      "path": "public-facing_body-double_-_disguised_true_government_official_as_guard_against_terrorism's_potential_for_success.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 4597,
+      "git_blob_sha": "fb32ec6cd40b9621489698bc255cfd8b3cf41d74"
+    },
+    {
+      "title": "q-and-a_sheet_-_precious-metal-enabled_criminal_relocation",
+      "path": "q-and-a_sheet_-_precious-metal-enabled_criminal_relocation.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 4817,
+      "git_blob_sha": "993e7cd9d955445b57115b42f1f4cf2fcdd070c8"
+    },
+    {
+      "title": "reclassification_or_misclassification_of_sentient_beings_as_remotely_controlled_non-sentient_assets",
+      "path": "reclassification_or_misclassification_of_sentient_beings_as_remotely_controlled_non-sentient_assets.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 6443,
+      "git_blob_sha": "8d59c01d6db25560a11a31acdbc549ac2c68b6e8"
+    },
+    {
+      "title": "regulatory_compliance_framework_-_information_sales_and_acquisition_under_similar_and_sub-optimally_performing_circumstances",
+      "path": "regulatory_compliance_framework_-_information_sales_and_acquisition_under_similar_and_sub-optimally_performing_circumstances.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 4521,
+      "git_blob_sha": "a4e9dbf942579188e2c28f55b4dfe4f69205109d"
+    },
+    {
+      "title": "requirements",
+      "path": "requirements.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 130,
+      "git_blob_sha": "2c4bec2bd3e864b4d923c5985a2e02b4c14f76ab"
+    },
+    {
+      "title": "research_paper_-_the_architecture_of_kickbacks-_analyzing_fraudulent_service_provision_and_procurement_corruption_in_enterprise_environments",
+      "path": "research_paper_-_the_architecture_of_kickbacks-_analyzing_fraudulent_service_provision_and_procurement_corruption_in_enterprise_environments.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 7736,
+      "git_blob_sha": "a0da27dfca3589afed276a666ff9431069eb3aca"
+    },
+    {
+      "title": "research_paper_-_the_phantom_provider-_an_analysis_of_impersonation_and_spontaneous_service_provision_in_cyber-physical_fraud",
+      "path": "research_paper_-_the_phantom_provider-_an_analysis_of_impersonation_and_spontaneous_service_provision_in_cyber-physical_fraud.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 6876,
+      "git_blob_sha": "13a20bebb96d4472c249d9ffe55663743e8e370f"
+    },
+    {
+      "title": "risks_adverse_effects_governance_considerations_associated_with_deployment_of_energy_signature_impacting_effects_-_against_criminals_trespassers_or_non-sentient_life-forms",
+      "path": "risks_adverse_effects_governance_considerations_associated_with_deployment_of_energy_signature_impacting_effects_-_against_criminals_trespassers_or_non-sentient_life-forms.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 38937,
+      "git_blob_sha": "7e50f81b07820bfe457af3b80068379c79510d7f"
+    },
+    {
+      "title": "rules_of_thumb_for_noticing_inaccurate_incomplete_or_counterfactual_data_relied_upon_or_recorded_and_commentary",
+      "path": "rules_of_thumb_for_noticing_inaccurate_incomplete_or_counterfactual_data_relied_upon_or_recorded_and_commentary.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 26322,
+      "git_blob_sha": "f5ceaadceeaf5866d46e8174508a46989ae5e0a1"
+    },
+    {
+      "title": "scenario_1_absence-based_exploitation",
+      "path": "scenario_1_absence-based_exploitation.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 5163,
+      "git_blob_sha": "58824b65ebb83e11a1565249785ce81f4c49c5ea"
+    },
+    {
+      "title": "scenario_2_deauthentication_followed_by_identity_reuse_or_session_replacement",
+      "path": "scenario_2_deauthentication_followed_by_identity_reuse_or_session_replacement.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 8368,
+      "git_blob_sha": "29ea5bca7c6123e1ff9c40822ebcb61fb8ccbe1d"
+    },
+    {
+      "title": "security_architecture_blueprint-_resilient_ASTA-TP_systems",
+      "path": "security_architecture_blueprint-_resilient_ASTA-TP_systems.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 6867,
+      "git_blob_sha": "14d05a0a6ba5e652568334660d20f1b164fe0899"
+    },
+    {
+      "title": "social_dynamics_anomaly_framework",
+      "path": "social_dynamics_anomaly_framework.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 7897,
+      "git_blob_sha": "b71c3271e582c480bcc08f4429ec5af4fb9b9c2b"
+    },
+    {
+      "title": "space_and_numbers_of_webservers",
+      "path": "space_and_numbers_of_webservers.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 580,
+      "git_blob_sha": "57b541224466f965a5d91e74a088c30101d0f0d2"
+    },
+    {
+      "title": "stalking-style_information_acquisition",
+      "path": "stalking-style_information_acquisition.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 96123,
+      "git_blob_sha": "04fae40d7ea7877f8ccaf6ddcbe27573735516cd"
+    },
+    {
+      "title": "talking_points-_precious-metal-enabled_criminal_relocation",
+      "path": "talking_points-_precious-metal-enabled_criminal_relocation.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 3878,
+      "git_blob_sha": "788f8cb84d383c87213f793881d48279a0c4d12b"
+    },
+    {
+      "title": "territorial_misrepresentation_and_or_misinterpretation_potentially_associated_with_deployment_of_remote_control_technology_effects_intended_for_use_on_non-sentient_life-forms",
+      "path": "territorial_misrepresentation_and_or_misinterpretation_potentially_associated_with_deployment_of_remote_control_technology_effects_intended_for_use_on_non-sentient_life-forms.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 3089,
+      "git_blob_sha": "3cdd93c7836ece96845750096c8e561e787d16ce"
+    },
+    {
+      "title": "testing_procedures_and_authorization",
+      "path": "testing_procedures_and_authorization.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 1718,
+      "git_blob_sha": "0d6ab8782233546c3fb222c086637090799cb457"
+    },
+    {
+      "title": "the_architecture_of_manufactured_social_validation_-_a_criminological_analysis_of_triangulated_deception",
+      "path": "the_architecture_of_manufactured_social_validation_-_a_criminological_analysis_of_triangulated_deception.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 4407,
+      "git_blob_sha": "0df992f14f05f5f9aad291c914da9ba2110141db"
+    },
+    {
+      "title": "the_collapse_of_control_exclusivity",
+      "path": "the_collapse_of_control_exclusivity.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 4579,
+      "git_blob_sha": "3bbd03a9fc6e719509045dd491a234f16002e5b8"
+    },
+    {
+      "title": "the_delegated_communication_series",
+      "path": "the_delegated_communication_series.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 4961,
+      "git_blob_sha": "dbc17cccb6981442fd87cafd03fb8c3c0a3684c9"
+    },
+    {
+      "title": "the_expectations_layer",
+      "path": "the_expectations_layer.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 5790,
+      "git_blob_sha": "3a38b8ea70c0508dc40b1dbd029c648a11fb54a6"
+    },
+    {
+      "title": "the_five_collapses_in_multi-actor_ci_-_humint_environments",
+      "path": "the_five_collapses_in_multi-actor_ci_-_humint_environments.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 5060,
+      "git_blob_sha": "885c57befd07e443ec7ed362600fe71fee145ec4"
+    },
+    {
+      "title": "the_five_collapses_theorem-_a_unified_structural_result_for_multi-actor_environments",
+      "path": "the_five_collapses_theorem-_a_unified_structural_result_for_multi-actor_environments.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 2845,
+      "git_blob_sha": "b782d5bcf05d983dec2afbffbe391f8a848e7432"
+    },
+    {
+      "title": "the_fragmented_lens-_why_no_actor_is_the_sole_source_of_interpretation",
+      "path": "the_fragmented_lens-_why_no_actor_is_the_sole_source_of_interpretation.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 6394,
+      "git_blob_sha": "fe3dc487404e2c322bfb9daf84b7f6f42f04693b"
+    },
+    {
+      "title": "the_multiplicity_of_eyes-_why_no_actor_is_the_sole_source_of_observation_in_modern_environments",
+      "path": "the_multiplicity_of_eyes-_why_no_actor_is_the_sole_source_of_observation_in_modern_environments.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 6614,
+      "git_blob_sha": "d2a77b6d0f33e2e5ffbd47e63269f81f05aeaa87"
+    },
+    {
+      "title": "the_observer_graph-_extended_structural_description",
+      "path": "the_observer_graph-_extended_structural_description.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 6618,
+      "git_blob_sha": "2ca1a1f74816a2ab42a0bbf41d84d9c79c5b71fc"
+    },
+    {
+      "title": "the_sole_source_fallacy-_why_no_actor_controls_the_response_space",
+      "path": "the_sole_source_fallacy-_why_no_actor_controls_the_response_space.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 4860,
+      "git_blob_sha": "29ac1398b25e138ffd4ea0315250100dc7e18807"
+    },
+    {
+      "title": "the_tribunal_identity_engine-an_academic_description",
+      "path": "the_tribunal_identity_engine-an_academic_description.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 6720,
+      "git_blob_sha": "1959d6f45a6dc816fb86944e89f0b1c9e0fc47b4"
+    },
+    {
+      "title": "total_information_interdiction_due_to_universal_unauthorized-actor_assumption",
+      "path": "total_information_interdiction_due_to_universal_unauthorized-actor_assumption.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 6811,
+      "git_blob_sha": "b586d0937841e45d002577c67676fab536e36121"
+    },
+    {
+      "title": "trust-state_manipulation_through_third-party_intermediaries-_a_comprehensive_study_of_local_and_external_authority_impersonation",
+      "path": "trust-state_manipulation_through_third-party_intermediaries-_a_comprehensive_study_of_local_and_external_authority_impersonation.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 10931,
+      "git_blob_sha": "b46150d791e10a7c503bf6bd84f311e0fe6b2412"
+    },
+    {
+      "title": "unified_anomaly_operating_system",
+      "path": "unified_anomaly_operating_system.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 10760,
+      "git_blob_sha": "deee8d7a56490e6056f758f193aa8b18c886800b"
+    },
+    {
+      "title": "unified_model_for_multi-actor_environments",
+      "path": "unified_model_for_multi-actor_environments.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 4807,
+      "git_blob_sha": "0e45630f15dd3fbdc733afa471b986caaa2e3c3c"
+    },
+    {
+      "title": "unified_threat_taxonomy-_authentication-state_transition_attacks_(ASTA)",
+      "path": "unified_threat_taxonomy-_authentication-state_transition_attacks_(ASTA).txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 7474,
+      "git_blob_sha": "b6a0477d25a96b01b45efa2dc5d699b6fba4e73e"
+    },
+    {
+      "title": "us_code_18_1385_posse_comitatus_act_-_ban_on_military_use_for_domestic_law_enforcement_or_deployment_within_the_national_boundaries",
+      "path": "us_code_18_1385_posse_comitatus_act_-_ban_on_military_use_for_domestic_law_enforcement_or_deployment_within_the_national_boundaries.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 4647,
+      "git_blob_sha": "0358533b5dd13b709eb38f35a6e2d0f1843cd402"
+    },
+    {
+      "title": "us_code_foreign_agents_statutes",
+      "path": "us_code_foreign_agents_statutes.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 5040,
+      "git_blob_sha": "a991b5304193bfdfb7c91e17ecdd5823cc3f6dc1"
+    },
+    {
+      "title": "us_code_violations_examples_-_misrepresentation_false_personation_identity_fraud",
+      "path": "us_code_violations_examples_-_misrepresentation_false_personation_identity_fraud.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 6308,
+      "git_blob_sha": "a8db3eb8b7241446648bb4f4dca58fb9616e4cca"
+    },
+    {
+      "title": "w3w",
+      "path": "w3w.py",
+      "extension": "py",
+      "kind": "text",
+      "size_bytes": 523,
+      "git_blob_sha": "6d346373b925f14907c34c9ae39c61cf5d7aba4e"
+    },
+    {
+      "title": "whitepaper-_co-location_vs_remote_onboarding_in_secure_systems",
+      "path": "whitepaper-_co-location_vs_remote_onboarding_in_secure_systems.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 10320,
+      "git_blob_sha": "5621d9063f9a419d40c256dfb6b6d3298c7171be"
+    },
+    {
+      "title": "whitepaper-_telepresence_in_networked_systems_-_security_implications_for_initial_contact_vs_post-established_connections",
+      "path": "whitepaper-_telepresence_in_networked_systems_-_security_implications_for_initial_contact_vs_post-established_connections.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 10106,
+      "git_blob_sha": "da841a11bdf6c02e2a51800215a5b76fd73ca55d"
+    },
+    {
+      "title": "willful_blindness_research_paper",
+      "path": "willful_blindness_research_paper.pdf",
+      "extension": "pdf",
+      "kind": "pdf",
+      "size_bytes": 61382,
+      "git_blob_sha": "2c1eb91c2fb4390bb5284e78c55f534816f6a872"
+    },
+    {
+      "title": "zero-misclassification_of_sentience_legal_and_judical_system_considerations",
+      "path": "zero-misclassification_of_sentience_legal_and_judical_system_considerations.txt",
+      "extension": "txt",
+      "kind": "text",
+      "size_bytes": 4836,
+      "git_blob_sha": "ef7b934e7a0fa22fc3b4b614d546334a628a1a04"
+    }
+  ]
+}
