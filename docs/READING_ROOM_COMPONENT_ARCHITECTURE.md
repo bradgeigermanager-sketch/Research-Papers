@@ -17,7 +17,7 @@ Components are selected by the user's task and the evidence available about each
 | Search and filter controls | Find documents by title/path and format | Catalogue title, path, extension |
 | Result cards | Scan titles, formats, and file sizes | File metadata |
 | PDF reader | Read page-based documents in-browser | Original PDF file |
-| Plain-text reader | Read text and source files with selectable text | Original text/source file |
+| Plain-text reader | Read text and source files with selectable text | Original text/source file |\n| Markdown reading/source modes | Render safe headings, paragraphs, lists, and fenced code; retain exact Markdown source mode | Original `.md` file; raw HTML is not executed |\n| Plain-text reading/source modes | Offer paragraph-oriented reading and exact source mode | Original `.txt` file |\n| BibTeX entry/source modes | Split recognizable entries into readable records while retaining exact bibliography source | Original `.bib` file; parser output is a display aid, not bibliographic validation |\n| Code and LaTeX source controls | Preserve source text with optional line numbers and line wrapping controls | Original `.py`, `.tex`, and `.latex` files; no execution or compilation |\n| PDF page reader | Embed the original PDF with browser-native page/zoom/print controls where supported | Original PDF; external open/download fallback |
 | Image viewer | Inspect image artifacts responsively | Original image file |
 | Document record | Preserve exact path, format, size, blob ID, and catalogue revision | Catalogue metadata |
 | Source actions | Open, download, or inspect original GitHub file | Repository path and GitHub URL |
@@ -37,8 +37,8 @@ These are deliberately not subject taxonomies. Subject collections will be added
 - Search matches title and repository path.
 - Filters are composable with the selected format-led collection.
 - Result cards show the exact source path and file size.
-- PDFs use the browser's native PDF renderer in an iframe, with original-file and download fallbacks.
-- Text/source files are loaded as text and displayed as selectable, line-wrapped content.
+- PDFs use the browser's native PDF renderer in an iframe, with original-file and download fallbacks. Reader controls depend on browser PDF support; the original file remains accessible.
+- Markdown has a safe rendered reading view and a source view; raw HTML is escaped rather than executed.\n- Plain text has paragraph-oriented reading and exact source views.\n- BibTeX has a best-effort entry-oriented display and an exact source view; parsed entries are not independently validated.\n- Python and LaTeX remain source-first; optional line numbers and line wrapping aid inspection. Python is never executed and LaTeX is not compiled in the browser.\n- Other text/source files retain selectable source display.\n- Text/source files are fetched as UTF-8 text; unsupported encodings or oversized files may require opening the original directly.
 - Image files are displayed with responsive sizing and alt text derived only from the filename.
 - Every reader includes a document record and links to the original source.
 - The interface supports keyboard focus, semantic landmarks, reduced-motion preferences, and a skip link.
