@@ -1,0 +1,32 @@
+name: Validate Research Papers reading room
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Validate catalogue and source-file integrity
+        run: python scripts/validate_reading_room.py
+      - name: Check embedded JavaScript syntax
+        shell: bash
+        run: |
+          python - <<'PY'
+          from html.parser import HTMLParser
+          from pathlib import Path
+          import re
+          html = Path("index.html").read_text(encoding="utf-8")
+          scripts = re.findall(r"<script>(.*?)</script>", html, flags=re.S)
+          assert scripts, "No inline application script found"
+          Path("/tmp/reading-room.js").write_text("\n".join(scripts), encoding="utf-8")
+          PY
+          node --check /tmp/reading-room.js
