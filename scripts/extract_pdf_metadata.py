@@ -77,7 +77,7 @@ def extract_pdf(path: Path, source_revision: str) -> dict:
                 })
                 record["warnings"].append(f"page_{page_number}_extraction_error")
         nonempty = sum(bool(item["text"].strip()) for item in record["pages"])
-        record["extraction_status"] = "complete" if nonempty == len(record["pages"]) else (
+        record["extraction_status"] = "complete" if record["pages"] and nonempty == len(record["pages"]) else (
             "partial" if nonempty else "no_text_detected"
         )
         if record["extraction_status"] != "complete":
