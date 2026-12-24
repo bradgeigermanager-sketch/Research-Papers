@@ -12,6 +12,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            /*
+            !/A_Highly_Decoupled_Compounding_Tragedy_of_the_Commons_-_A_Market_in_Which_Independent_Brokers_Compete_to_Market_Products_Whose_Defects_are_Systematically_Underrepresented_While_Organizational_Purchasers_are_Incentivized_to_Acquire_Those_Products_Rather_Than_to_Maximize_Their_Actual_Long-Term_Value.txt
+          sparse-checkout-cone-mode: false
       - uses: actions/setup-python@v5
         with:
           python-version: '3.x'
