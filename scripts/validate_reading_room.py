@@ -18,11 +18,34 @@ for item in entries:
     assert (ROOT / item["path"]).is_file(), f"Missing source file: {item['path']}"
     assert item["kind"] in {"pdf", "text", "file"}, item["path"]
 
+# The enrichment queue must cover the catalogue exactly without asserting
+# unreviewed bibliographic or subject metadata.
+queue = json.loads((ROOT / "metadata/review-queue.json").read_text(encoding="utf-8"))
+schema = json.loads((ROOT / "schemas/document-metadata.schema.json").read_text(encoding="utf-8"))
+assert queue["schema_version"] == "1.0.0"
+assert queue["generated_from_catalog_revision"] == catalog["source_revision"]
+assert schema["$schema"].endswith("2020-12/schema")
+records = queue["entries"]
+queue_paths = [item["document_id"] for item in records]
+assert len(queue_paths) == len(set(queue_paths)), "Duplicate metadata queue document IDs"
+assert set(queue_paths) == set(paths), "Metadata queue and catalogue paths differ"
+catalog_by_path = {item["path"]: item for item in entries}
+for record in records:
+    source = catalog_by_path[record["document_id"]]
+    assert record["source_path"] == source["path"]
+    assert record["source_git_blob_sha"] == source["git_blob_sha"]
+    assert record["source_revision"] == catalog["source_revision"]
+    assert record["review_status"] in {"unreviewed", "in_review", "reviewed", "needs_source"}
+    assert isinstance(record["metadata"]["subjects"], list)
+    if record["review_status"] == "unreviewed":
+        assert record["metadata"]["subjects"] == [], record["document_id"]
+
 class DocumentParser(HTMLParser):
     def __init__(self):
         super().__init__()
         self.ids = set()
         self.has_main = False
+
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
         if "id" in attrs:
@@ -35,6 +58,11 @@ page = (ROOT / "index.html").read_text(encoding="utf-8")
 parser = DocumentParser()
 parser.feed(page)
 assert parser.has_main, "Missing main landmark"
-for required in ("catalog.json", "aria-label", "Skip to document catalogue", "PDF"):
+for required in ("catalog.json", "aria-label", "Skip to document browser", "PDF"):
     assert required.lower() in page.lower(), f"Missing expected page feature: {required}"
-print(f"Validated {len(entries)} catalogue records: {catalog['counts']['pdf']} PDFs, {catalog['counts']['text']} text/source files, {catalog['counts']['other']} other files.")
+
+print(
+    f"Validated {len(entries)} catalogue records and {len(records)} metadata queue records: "
+    f"{catalog['counts']['pdf']} PDFs, {catalog['counts']['text']} text/source files, "
+    f"{catalog['counts']['other']} other files."
+)
