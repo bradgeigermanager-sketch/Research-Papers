@@ -15,7 +15,12 @@ assert catalog["counts"]["text"] == sum(item["kind"] == "text" for item in entri
 assert catalog["counts"]["other"] == sum(item["kind"] == "file" for item in entries)
 for item in entries:
     assert re.fullmatch(r"[0-9a-f]{40}", item["git_blob_sha"]), item["path"]
-    assert (ROOT / item["path"]).is_file(), f"Missing source file: {item['path']}"
+    # GitHub Actions runners use filesystems with a 255-byte filename limit.
+    # Preserve over-limit repository paths in the catalogue; the reader falls
+    # back to the raw GitHub source for those files.
+    filename = item["path"].rsplit("/", 1)[-1]
+    if len(filename.encode("utf-8")) <= 255:
+        assert (ROOT / item["path"]).is_file(), f"Missing source file: {item['path']}"
     assert item["kind"] in {"pdf", "text", "file"}, item["path"]
 
 # The enrichment queue must cover the catalogue exactly without asserting
