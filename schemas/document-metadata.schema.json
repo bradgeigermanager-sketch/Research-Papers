@@ -1,0 +1,209 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://bradgeigermanager-sketch.github.io/Research-Papers/schemas/document-metadata.schema.json",
+  "title": "Research Papers document metadata record",
+  "type": "object",
+  "required": [
+    "document_id",
+    "source_path",
+    "source_git_blob_sha",
+    "source_revision",
+    "review_status",
+    "metadata",
+    "field_provenance",
+    "relationships"
+  ],
+  "properties": {
+    "document_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_path": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_git_blob_sha": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{40}$"
+    },
+    "source_revision": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{40}$"
+    },
+    "filename_label": {
+      "type": "string"
+    },
+    "filename_label_status": {
+      "enum": [
+        "filename_derived_unverified",
+        "reviewed_as_title",
+        "replaced_by_verified_title"
+      ]
+    },
+    "review_status": {
+      "enum": [
+        "unreviewed",
+        "in_review",
+        "reviewed",
+        "needs_source"
+      ]
+    },
+    "metadata": {
+      "type": "object",
+      "properties": {
+        "authors": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "type": "string"
+          }
+        },
+        "document_date": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "publication_title": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "publisher": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "doi": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "abstract": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "language": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "subjects": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "keywords": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        }
+      },
+      "additionalProperties": false
+    },
+    "field_provenance": {
+      "type": "object",
+      "description": "Per-field evidence record; each populated field must identify source, method, and review state.",
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "source_path",
+          "method",
+          "status"
+        ],
+        "properties": {
+          "source_path": {
+            "type": "string"
+          },
+          "page": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 1
+          },
+          "method": {
+            "enum": [
+              "document_front_matter",
+              "document_body",
+              "embedded_metadata",
+              "external_registry",
+              "human_verified",
+              "other"
+            ]
+          },
+          "status": {
+            "enum": [
+              "extracted_unverified",
+              "externally_matched_unverified",
+              "human_verified",
+              "conflicting",
+              "not_found"
+            ]
+          },
+          "note": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "relationships": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "target_document_id",
+          "relationship_type",
+          "evidence_status"
+        ],
+        "properties": {
+          "target_document_id": {
+            "type": "string"
+          },
+          "relationship_type": {
+            "enum": [
+              "version_of",
+              "translation_of",
+              "part_of",
+              "cites",
+              "cited_by",
+              "supplement_to",
+              "dataset_for",
+              "code_for",
+              "related_topic",
+              "duplicate_candidate"
+            ]
+          },
+          "evidence_status": {
+            "enum": [
+              "proposed",
+              "source_supported",
+              "human_verified"
+            ]
+          },
+          "evidence_note": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "reviewer_notes": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": false
+}
