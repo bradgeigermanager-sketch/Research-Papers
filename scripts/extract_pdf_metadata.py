@@ -125,7 +125,7 @@ def main() -> int:
             result = extract_pdf(ROOT / item["path"], catalog["source_revision"])
             if result.get("extraction_status") in {"document_extraction_error", "encrypted"}:
                 failures += 1
-            handle.write(json.dumps(result, ensure_ascii=False) + "\\n")
+            handle.write(json.dumps(result, ensure_ascii=False) + "\n")
     print(f"Wrote {len(pdfs)} PDF candidate records to {output.relative_to(ROOT) if output.is_relative_to(ROOT) else output}; {failures} require attention.")
     return 0
 
