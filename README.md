@@ -113,3 +113,8 @@ The portal remains a draft until its pull request is reviewed and merged and Git
 ### Reading-room design
 
 The reading-room interface and its format-led component strategy are documented in [Reading-room component architecture](docs/READING_ROOM_COMPONENT_ARCHITECTURE.md). This explains which components are grounded in current file metadata and which richer features are deferred until content extraction and review are available.
+
+
+## Repository inventory
+
+See [INVENTORY.md](INVENTORY.md) for the repository inventory status and validation checklist. This inventory is explicitly incomplete until its exact source commit and full recursive tree have been verified.
